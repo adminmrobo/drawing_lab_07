@@ -197,7 +197,7 @@ add("g3_office", 3, "3부 참고 갤러리", 10, "사무실 의자에 앉아 턱
     outfit={"sia": "navy suit jacket and matching straight trousers, white shirt"})
 add("g3_point", 3, "3부 참고 갤러리", 59, "흰 바탕에 청록 삼각형 무늬 — 바닥에 앉아 윙크하며 두 손가락으로 가리키는 시아", "3:4", "gloss",
     ["sia"], "Sia sits on the floor with legs folded to one side, leaning forward and pointing both index fingers at the viewer with a playful wink and a big grin; a big teal triangle shape behind her on white; camera at her eye level",
-    outfit={"sia": "brown jacket over a cream cable-knit sweater and a dark red bow, long brown plaid skirt, white loose socks and brown loafers"}, extra="Office-casual adult look, not a school uniform.")
+    outfit={"sia": "brown suede jacket over a cream cable-knit sweater, wide brown trousers, white sneakers"}, extra="Adult casual look: no bow or ribbon tie, no plaid skirt, no loose socks.")
 add("g3_sport", 3, "3부 참고 갤러리", 63, "파란 하늘 아래 운동하러 가는 시아 — 큰 검은 맨투맨과 운동복 바지, 물병", "2:3", "gloss",
     ["sia"], "a sunny city street with a blue sky; Sia walks toward the viewer with one hand behind her head and a clear water bottle in the other hand, relaxed smile; camera at chest height, framed from the knees up",
     outfit={"sia": "oversized black sweatshirt with white side stripes (no letters), loose black jogger pants"})
@@ -230,7 +230,8 @@ add("g4_point", 4, "4부 참고 갤러리", 45, "검은 바탕에 크기가 다�
     outfit={"moa": "black dress with a white ribbon tie"})
 add("g4_bighead", 4, "4부 참고 갤러리", 51, "자기 얼굴만 한 거대한 모아 머리 쿠션을 머리 위로 든 채 땀 흘리며 허둥대는 모아", "5:7", "cel",
     ["moa"], "Moa struggles to hold up a giant round cushion shaped like her own smiling head (soft toy proportions, big glossy eyes) above her shoulders, sweating and flustered with an open mouth; plain white background",
-    outfit={"moa": "her cardigan outfit"})
+    outfit={"moa": "her cardigan outfit with the long navy skirt below the knee"},
+    extra="Moa herself has normal adult proportions (about seven heads tall, adult face and figure); only the head-shaped cushion is cartoonish.")
 add("g4_snake", 4, "4부 참고 갤러리", 53, "꽃무늬 분홍 기모노를 입은 모아의 목과 허리에 순한 흰 뱀이 감겨 있고, 모아가 울상으로 굳어 있는 새해 그림", "5:6", "cel",
     ["moa"], "a bright golden-yellow textured background; Moa in a pink floral kimono with a dark obi stands frozen with fists raised and teary panicked eyes, while a calm white snake with red eyes is loosely draped around her shoulders and waist; a tall empty area on the left where calligraphy would go (no characters)",
     outfit={"moa": "pink floral kimono with a dark patterned obi and a red cord"})
@@ -267,7 +268,7 @@ add("g5_window", 5, "5부 참고 갤러리", 32, "창가 선반에 걸터앉아 
     outfit={"moa": "white long-sleeve sailor-collar style blouse with a light blue bow (styled as adult casual wear), long navy skirt below the knee, a white scrunchie in her hair"}, extra="Adult casual look, not a school uniform.")
 add("g5_kneel", 5, "5부 참고 갤러리", 30, "다다미방 이불 위에 무릎 꿇고 앉아 위를 올려다보며 웃는 시아 — 남색 재킷과 빨간 리본", "4:9", "gloss",
     ["sia"], "a Japanese-style room with tatami and a sliding door; Sia kneels upright on a white futon (seiza), hands resting on her lap, looking up with a shy smile; camera at kneeling eye level",
-    outfit={"sia": "navy jacket with white trim over a white shirt and a red bow, long navy skirt, black tights"}, extra="Adult office look, not a school uniform.")
+    outfit={"sia": "charcoal knit office cardigan over a cream high-neck blouse, long gray A-line skirt to the ankles, gray tights"}, extra="Adult office look: no blazer, no bow or ribbon tie, no pleated skirt.")
 
 # ================= 6부 튀는 컷 찾기 (이상치 탐지 × 컷 일관성) — 70·58·25·36 본문, 64·39·66·62·15 갤러리
 add("s6_1_six", 6, "6부 1단계", 70, "여섯 컷 연대기 — 책상 앞의 하루가 해마다 일하는 방식이 바뀌고 작은 주황 초파리 조수들이 점점 늘어나는 이야기", "1:1", "flat",
@@ -284,7 +285,7 @@ add("g6_brawl", 6, "6부 참고 갤러리", 64, "베개 싸움이 벌어진 연�
     ["bot"], "a messy lab room full of flying paper; about ten adult lab staff with round blank colored circle masks over their faces (each circle a different plain color with a simple geometric shape, no logos) wrestle and pillow-fight; in the foreground AbaBot sits relaxed in an office chair seen from behind with hands behind its head")
 add("g6_uiux", 6, "6부 참고 갤러리", 39, "두 단 비교 — 위는 깔끔한 애니풍의 모아, 아래는 막 일어나 머리가 사방으로 뻗친 박사의 반실사 얼굴", "1:1", "semi",
     ["moa", "doctor"], "two stacked panels with an empty white area on the right of each (no text): TOP, a neat clean anime-style Moa leaning forward over a desk with a gentle smile; BOTTOM, the Professor's semi-realistic face just woken up, hair sticking out wildly in every direction, tired blank stare, no glasses",
-    outfit={"moa": "white camisole dress layered over a white t-shirt"})
+    outfit={"moa": "high-neck white blouse buttoned up to the collar under a beige knit cardigan", "doctor": "white lab coat over a black vest, white shirt and black tie, and NO glasses (he just woke up)"})
 add("g6_sketch", 6, "6부 참고 갤러리", 66, "회색 러프 만화 두 장면 — 왼쪽은 휴대전화로 셀카를 찍는 모아, 오른쪽은 그 사진을 받아 보고 눈을 감고 행복해하는 시아", "4:3", "manga_bw",
     ["moa", "sia"], "a rough grayscale manga sketch page with a hand-drawn panel border: LEFT, Moa sits hugging one knee and takes a selfie with a phone near her face, smiling; small round icon of Moa in the corner; RIGHT, Sia looks at her phone with closed eyes and a dreamy blissful smile, little sparkle and heart marks around; empty speech areas (no text)",
     outfit={"moa": "loose oversized jacket over a tank top and long sweatpants", "sia": "loose t-shirt"})
@@ -476,6 +477,25 @@ if __name__ == "__main__":
             z.write(os.path.join(D, fn), f"image_requests/{fn}")
         for fn in sorted(os.listdir(os.path.join(ROOT, "assets", "refs"))):
             z.write(os.path.join(ROOT, "assets", "refs", fn), f"refs/{fn}")
+    RETRY = ["g3_point", "g4_bighead", "g5_kneel", "g6_uiux"]
+    RD = os.path.join(ROOT, "docs", "image_requests_retry")
+    if os.path.exists(RD):
+        shutil.rmtree(RD)
+    os.makedirs(RD)
+    body = "# 다시 만들 그림 4장 (2026-11-30)\n첫 결과가 이 편의 그림 방침(교복 느낌·노출·어린 체형 금지)에 걸려 페이지에 싣지 않았습니다. 고친 프롬프트로 다시 만들어 같은 파일 이름으로 보내 주세요. 그림마다 새 대화에서, 첨부 그림을 먼저 올리세요.\n"
+    for k in RETRY:
+        it = ITEM[k]
+        att, _ = attach_of([it])
+        body += f"\n==================== {k}.webp ({it['use']})\n첨부: {', '.join(att)}\n그림 설명: {it['alt']}\n\n{PROMPTS[k]}\n"
+    open(os.path.join(RD, "다시만들기_4장.txt"), "w").write(body)
+    zr = os.path.join(ROOT, "docs", "구조먼저그리기연구실_07_비지도학습편_그림요청_다시만들기4장.zip")
+    with zipfile.ZipFile(zr, "w", zipfile.ZIP_DEFLATED) as z:
+        z.write(os.path.join(RD, "다시만들기_4장.txt"), "다시만들기_4장.txt")
+        for k in RETRY:
+            for c in ITEM[k]["chars"]:
+                for f in REFS.get(c, []):
+                    if f.endswith(".png") and f"refs/{f}" not in z.namelist():
+                        z.write(os.path.join(ROOT, "assets", "refs", f), f"refs/{f}")
     from collections import Counter
     print(len(ITEMS), "장", len(convs), "대화", Counter(it["key"][0] for it in ITEMS), Counter(it["part"] for it in ITEMS))
     print(sorted(Counter(it["src"] for it in ITEMS if it["src"] and not it["key"].startswith("m")).items()))

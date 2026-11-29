@@ -9,7 +9,7 @@ from content_b import P4, P5, P6
 from content_c import P7
 from content_make import MAKE
 from make_requests import PROMPTS, ITEM, ITEMS, ATTACH_OF
-from img_notes import ALT, MAKE_RES
+from img_notes import ALT, MAKE_RES, HELD
 from ui import R, S, CB
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -169,6 +169,9 @@ def art(key, cap=None, pre="", cls=""):
     cap_html = f"<figcaption>{E(cap)}</figcaption>" if cap else ""
     if has_img(key):
         return f'<figure class="art {cls}" data-img="{key}"><img src="{pre}assets/img/{key}.webp" alt="{E(alt)}" loading="lazy" decoding="async">{cap_html}</figure>'
+    if key in HELD:
+        return (f'<figure class="art {cls}" data-img="{key}"><div class="ph-art" style="--ar:{ar_of(it["ratio"])}" role="img" aria-label="{E(alt)}">'
+                f'<b>다시 만드는 중 · {key}</b><span>{E(HELD[key])}</span></div>{cap_html}</figure>')
     return (f'<figure class="art {cls}" data-img="{key}"><div class="ph-art" style="--ar:{ar_of(it["ratio"])}" role="img" aria-label="{E(alt)}">'
             f'<b>그림 준비 중 · {key}</b><span>{E(alt)}</span></div>{cap_html}</figure>')
 
@@ -465,10 +468,10 @@ def build_index():
 <tr><td>합격 자리</td><td>가까운 사람과 ≥ 0.25, 중심과 ≤ 0.45</td><td>노을 0.47 · 0.42</td><td><a href="07_newface.html#s4">7부 4단계</a></td></tr>
 </tbody></table></div></div></section>
 <section id="cast"><div class="wrap"><h2>등장인물</h2><div class="cast-grid">{''.join(f'<div class="who">{face(k, "e01" if k in ("haru","sia","moa","noeul") else "e13")}<b>{E(CH[k][0])}</b><span>{E(CH[k][1])}</span></div>' for k in ["doctor","haru","sia","moa","noeul","jupanbot","fruitfly","x1","x2","x3"])}</div>
-<p class="hint" style="margin-top:10px">하루·시아·모아·노을은 20대 성인, 박사는 30대 성인 남성입니다. 노을의 얼굴 아이콘은 7부 설정 시트 그림이 들어오기 전까지 쓰는 임시 픽셀 그림입니다.</p></div></section>
+<p class="hint" style="margin-top:10px">하루·시아·모아·노을은 20대 성인, 박사는 30대 성인 남성입니다. 노을의 얼굴 아이콘은 7부 표정 시트에서 잘라 썼습니다.</p></div></section>
 <section id="source"><div class="wrap"><h2>원리와 출처</h2>
 <p>비지도학습의 원리는 군집화(MacQueen 1967, Lloyd 1982), 오토인코더(Hinton·Salakhutdinov 2006)와 잠재 공간(Kingma·Welling 2014, Radford 외 2016, Shen 외 2020), 주성분 분석(Pearson 1901, Hotelling 1933, Turk·Pentland 1991), 연관 규칙(Agrawal 외 1993), 이상치 탐지(Breunig 외 2000), 커널 밀도 추정(Parzen 1962)을 바탕으로 쉽게 풀었습니다. 그림 생성 AI의 포즈 지정·부분 수정·캐릭터 일관성·낱말과 그림의 연결은 Zhang 외(2023), Rombach 외(2022), Ruiz 외(2023), Radford 외(2021)를 참고했습니다.</p>
-<p>실험은 모두 페이지 안에서 직접 계산해 그리며, 실험의 데이터와 기준은 원리를 보이기 위한 예시값입니다. 그림 95장(표지 9장은 픽셀풍, 본문 28장·참고 갤러리 44장·직접 만들기 B 14장은 셀 애니풍·반실사·플랫·펜 낙서·극화체·TV 만화풍·3D 만화풍·실사 합성 등)은 Genspark로 만듭니다. 그림이 들어오기 전까지는 '그림 준비 중' 자리로 두며, 요청과 다르게 나온 곳은 그림 설명과 '실제 결과'에 있는 그대로 적습니다. 요청문은 저장소 <code>docs/image_requests/</code>에 있습니다.</p></div></section>
+<p>실험은 모두 페이지 안에서 직접 계산해 그리며, 실험의 데이터와 기준은 원리를 보이기 위한 예시값입니다. 그림 95장(표지 9장은 픽셀풍, 본문 28장·참고 갤러리 44장·직접 만들기 B 14장은 셀 애니풍·반실사·플랫·펜 낙서·극화체·TV 만화풍·3D 만화풍·실사 합성 등)은 Genspark로 만들었습니다(2026-11-30). 요청과 다르게 나온 곳 — 모아 여섯 명의 머리 모양이 바뀌지 않은 표지, 보조 연구원 대신 셋이 여러 번 그려진 단체 사진, 초파리 인형이 병아리처럼 나온 플랫 그림, 앞모습 그림에서 노을의 금귀걸이가 반대쪽 귀로 뒤집힌 것 등 — 은 그림 설명과 '실제 결과'에 있는 그대로 적었습니다. 첫 결과가 그림 방침(교복 느낌·노출·어린 체형)에 걸린 갤러리 그림 4장은 싣지 않고 다시 만들고 있습니다. 요청문은 저장소 <code>docs/image_requests/</code>에 있습니다.</p></div></section>
 """
     s += kg_block("index", [P["file"] for P in PARTS] + ["practice/index.html", "index.html"])
     s += footer()
