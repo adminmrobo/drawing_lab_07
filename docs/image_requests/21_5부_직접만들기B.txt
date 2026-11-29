@@ -1,0 +1,25 @@
+# 대화 21 · 5부_직접만들기B · 2장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png
+
+==================== m5_1b.webp (5부 직접 만들기 1 B · 참고 원본 23번의 콘셉트·포즈·화풍)
+그림 설명: 같은 계산대 장면을 '편의점 알바 유니폼' 낱말로만 요청한 그림 — 로고 같은 무늬·이름표 글자·모자까지 따라 나온 결과
+
+Illustration, square 1:1.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the same convenience-store checkout scene; Haru wears 'a convenience store part-timer uniform' (no further description)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a convenience store part-timer uniform
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m5_2b.webp (5부 직접 만들기 2 B · 참고 원본 27번의 콘셉트·포즈·화풍)
+그림 설명: 같은 구도를 '메이드' 낱말로만 요청한 그림 — 찻잔·쟁반·머리 장식 같은 소품이 함께 따라 나온 결과
+
+Illustration, vertical 5:7.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the same bust shot in front of an ornate frame; Sia is 'a maid' (no further description of clothing or props)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a maid outfit
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

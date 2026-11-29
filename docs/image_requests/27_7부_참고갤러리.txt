@@ -1,0 +1,25 @@
+# 대화 27 · 7부_참고갤러리 · 2장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: noeul_sheet.png ('7부_노을설정시트_가장먼저' 대화에서 만든 s7_3_sheet를 내려받아 이 이름으로 첨부)
+
+==================== g7_expr.webp (7부 갤러리 · 참고 원본 71번의 콘셉트·포즈·화풍)
+그림 설명: 노을 표정 스무 가지 시트 — 4줄 5장, 머리와 옷은 같고 표정만 바뀌는 그림
+
+Illustration, vertical 4:5.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: an expression sheet with 4 rows × 5 bust portraits on white, empty strip under each (no labels): same angle, hair and outfit; expressions in order — joyful smile, bursting laughter, gentle smile, affectionate smile with cheek on hand, embarrassed; intensely embarrassed, playful wink, smug smile, curious, deep in thought; surprised, shocked, worried, nervous with sweat, annoyed; furious, pouting, crying, relieved, sleepy
+Characters:
+  - Noeul, the one-day part-timer (adult woman in her twenties, tall athletic build, SHORT copper-orange wolf-cut hair with a few lighter sun-bleached strands, EXACTLY ONE small gold hoop earring on her RIGHT ear (viewer's left side), green eyes, light freckles across the nose), wearing mustard-yellow work shirt with rolled-up sleeves, dark olive cargo pants, short orange canvas apron with one big front pocket, white sneakers
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g7_figure.webp (7부 갤러리 · 참고 원본 16번의 콘셉트·포즈·화풍)
+그림 설명: 기자회견 탁자 위 노을 피규어 사진 — 큰 머리 작은 몸의 비닐 장난감, 주황 앞치마와 공구 상자
+
+Photograph, square 1:1.
+Art style: photograph of a real glossy vinyl 3D figure (designer-toy style, smooth matte plastic, big head and small body as a TOY OBJECT), shallow depth of field.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a vinyl designer-toy figure of Noeul standing on a dark blue press-conference table next to a microphone: toy proportions with a big head and small body, short copper-orange hair, gold hoop on the right ear, mustard shirt and orange apron, holding a tiny toolbox; blurred dark backdrop
+Characters:
+  - Noeul, the one-day part-timer (adult woman in her twenties, tall athletic build, SHORT copper-orange wolf-cut hair with a few lighter sun-bleached strands, EXACTLY ONE small gold hoop earring on her RIGHT ear (viewer's left side), green eyes, light freckles across the nose), wearing mustard-yellow work shirt with rolled-up sleeves, dark olive cargo pants, short orange canvas apron with one big front pocket, white sneakers
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

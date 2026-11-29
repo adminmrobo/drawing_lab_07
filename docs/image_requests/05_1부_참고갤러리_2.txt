@@ -1,0 +1,50 @@
+# 대화 05 · 1부_참고갤러리_2 · 4장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: moa_anime_base.png, moa_sheet.png, sia_anime_base.png, sia_sheet.png, doctor_sheet.png, haru_anime_base.png, haru_sheet.png
+
+==================== g1_phone2.webp (1부 참고 갤러리 · 참고 원본 26번의 콘셉트·포즈·화풍)
+그림 설명: 두 컷 나란히 — 왼쪽 탁자에 기대 전화하는 모아, 오른쪽 냄비 앞에서 전화 받으며 컵을 들여다보는 시아
+
+Illustration, wide 16:9.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a two-panel comic side by side: LEFT panel, Moa leans on a table and talks on her phone explaining something; RIGHT panel, Sia holds her phone to her ear and looks down at a red pot full of drinking glasses with a puzzled face (she misunderstood the rice-cooking instructions); empty white areas where speech would go (no bubbles)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing loose beige sweater
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing dark navy sweater
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_gekiga3.webp (1부 참고 갤러리 · 참고 원본 38번의 콘셉트·포즈·화풍)
+그림 설명: 극화체 두 단 — 위는 짙은 셔츠의 박사와 두 연구원이 팔짱 끼고 지켜보는 장면, 아래는 박사의 굳은 얼굴 클로즈업
+
+Illustration, wide 4:3.
+Art style: dramatic Korean action-webtoon style, heavy black ink, sharp hatching, intense close-up, radial speed lines, slightly muted colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a two-tier dramatic panel: TOP, three serious men stand in an old lab courtyard watching something — the Professor in the center with two adult male lab colleagues (long hair, sunglasses) behind him; BOTTOM, an extreme close-up of the Professor's intense face looking sideways; sepia tone
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing dark open jacket over a light turtleneck
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_chase.webp (1부 참고 갤러리 · 참고 원본 43번의 콘셉트·포즈·화풍)
+그림 설명: 세 장면 만화 — 큰 키의 시아가 다가오자 박사가 '스포일러 금지'라며 달아나는 쫓고 쫓기기
+
+Illustration, square 1:1.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a three-panel comic: big left panel, Sia walks calmly behind the Professor who walks with a grumpy side glance; small top-right panel, Sia speeds up, the Professor starts to run; bottom-right panel, the Professor sprints away covering his ears with speed lines while Sia chases (comedic 'no spoilers' chase); gray floor with sharp perspective lines
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing yellow t-shirt and long red track pants
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing blue and white raglan t-shirt and black shorts
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_duo.webp (1부 참고 갤러리 · 참고 원본 68번의 콘셉트·포즈·화풍)
+그림 설명: 실사 초원 배경에 합성된 두 사람 합주 — 베이스의 시아와 기타의 하루가 머리를 휘날리는 장면
+
+Illustration, wide 16:9.
+Art style: anime characters composited onto a real photograph background — cel-shaded characters with soft realistic shadows on a photographic location.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: two players head-banging on dry grass in front of a tall stack of black amplifiers without brand names and an old shed (real photo background): Sia plays a white bass on the left, Haru plays a black electric guitar on the right in a wide stance, hair flying so faces are hidden, a microphone stand on the right
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing black t-shirt with a plain fruit-fly symbol, long black skirt
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing pink track jacket, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

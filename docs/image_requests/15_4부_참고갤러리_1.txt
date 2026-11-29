@@ -1,0 +1,48 @@
+# 대화 15 · 4부_참고갤러리_1 · 4장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: moa_anime_base.png, moa_sheet.png, haru_anime_base.png, haru_sheet.png, doctor_sheet.png
+
+==================== g4_pat.webp (4부 참고 갤러리 · 참고 원본 11번의 콘셉트·포즈·화풍)
+그림 설명: 위에서 내민 손이 모아의 머리를 쓰다듬고, 모아가 눈을 감고 활짝 웃는 클로즈업
+
+Illustration, vertical 3:4.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a close-up from slightly above: a hand reaches in from the top edge and pats Moa's head, three small yellow pop lines; Moa closes her eyes and laughs happily with blushing cheeks; plain cream background
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing her cardigan outfit, also wearing a headband with soft cat-ear shapes on top of her white headband
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_react4.webp (4부 참고 갤러리 · 참고 원본 56번의 콘셉트·포즈·화풍)
+그림 설명: 두 줄 네 단 — 왼쪽은 하루와 동료가 장난치는 장면들, 오른쪽은 그걸 보며 점점 놀라고 화가 나는 박사 얼굴
+
+Illustration, vertical 4:5.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a 4-row × 2-column reaction meme layout: left column shows four short lab scenes (Haru and an adult male colleague giving peace signs as old friends, chatting closely over coffee, sharing earbuds, walking down a sunny hallway together); right column shows the Professor in an office chair reacting more and more strongly in each row — calm, shocked, screaming, then glowing red eyes with comic red laser beams; empty yellow strips at the bottom of the left panels (no text)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_hoodie2.webp (4부 참고 갤러리 · 참고 원본 46번의 콘셉트·포즈·화풍)
+그림 설명: 두 단 반응 — 위는 고개를 돌리며 손사래 치는 모아, 아래는 손가락으로 가리키며 씩 웃는 모아(큰 후드 차림)
+
+Illustration, square 1:1.
+Art style: loose digital pen sketch with confident wobbly lines and flat pastel color fills, light paper texture, character-sheet doodle feel.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a two-row reaction meme on white: top, Moa turns her head away with closed eyes and raises a hand to refuse; bottom, Moa points at the viewer with a smug grin; empty white space on the right of each row (no text)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing oversized blue hoodie with drawstrings, sleeves covering her hands
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_expect.webp (4부 참고 갤러리 · 참고 원본 65번의 콘셉트·포즈·화풍)
+그림 설명: 기대와 현실 두 쪽 — 왼쪽은 반짝이는 3D 만화풍으로 웃는 모아, 오른쪽은 같은 얼굴이 흑백 공포 조명으로 일그러진 모아
+
+Illustration, square 1:1.
+Art style: glossy 3D animated-film character render, smooth plastic-like skin, big expressive features, soft studio light.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a two-column expectation-versus-reality meme: top of each column is an empty white area; LEFT bottom, Moa rendered as a glossy 3D animated-film character with a wide friendly smile on a gray background; RIGHT bottom, the same 3D face in grainy black-and-white with harsh shadow covering one eye and a creepy stretched grin
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

@@ -1,0 +1,863 @@
+{
+ "series": "구조 먼저 그리기 연구실 07 · 비지도학습 편",
+ "requested": "2026-11-30",
+ "received": null,
+ "count": 95,
+ "images": [
+  {
+   "file": "cover_index.webp",
+   "part": 0,
+   "use": "목차 표지",
+   "style": "pixel",
+   "ratio": "16:9",
+   "conversation": "01_표지_1",
+   "status": "요청함"
+  },
+  {
+   "file": "cover_01.webp",
+   "part": 1,
+   "use": "1부 표지",
+   "style": "pixel",
+   "ratio": "16:9",
+   "conversation": "01_표지_1",
+   "status": "요청함"
+  },
+  {
+   "file": "cover_02.webp",
+   "part": 2,
+   "use": "2부 표지",
+   "style": "pixel",
+   "ratio": "16:9",
+   "conversation": "01_표지_1",
+   "status": "요청함"
+  },
+  {
+   "file": "cover_03.webp",
+   "part": 3,
+   "use": "3부 표지",
+   "style": "pixel",
+   "ratio": "16:9",
+   "conversation": "01_표지_1",
+   "status": "요청함"
+  },
+  {
+   "file": "cover_04.webp",
+   "part": 4,
+   "use": "4부 표지",
+   "style": "pixel",
+   "ratio": "16:9",
+   "conversation": "01_표지_1",
+   "status": "요청함"
+  },
+  {
+   "file": "cover_05.webp",
+   "part": 5,
+   "use": "5부 표지",
+   "style": "pixel",
+   "ratio": "16:9",
+   "conversation": "02_표지_2",
+   "status": "요청함"
+  },
+  {
+   "file": "cover_06.webp",
+   "part": 6,
+   "use": "6부 표지",
+   "style": "pixel",
+   "ratio": "16:9",
+   "conversation": "02_표지_2",
+   "status": "요청함"
+  },
+  {
+   "file": "cover_07.webp",
+   "part": 7,
+   "use": "7부 표지",
+   "style": "pixel",
+   "ratio": "16:9",
+   "conversation": "02_표지_2",
+   "status": "요청함"
+  },
+  {
+   "file": "cover_08.webp",
+   "part": 8,
+   "use": "8부(실전 연습장) 표지",
+   "style": "pixel",
+   "ratio": "16:9",
+   "conversation": "02_표지_2",
+   "status": "요청함"
+  },
+  {
+   "file": "s1_1_grid.webp",
+   "part": 1,
+   "use": "1부 1단계",
+   "style": "cel",
+   "ratio": "1:1",
+   "conversation": "03_1부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s1_2_group.webp",
+   "part": 1,
+   "use": "1부 2단계",
+   "style": "cel",
+   "ratio": "3:4",
+   "conversation": "03_1부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s1_3_band.webp",
+   "part": 1,
+   "use": "1부 3단계",
+   "style": "composite",
+   "ratio": "2:1",
+   "conversation": "03_1부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s1_4_selfie.webp",
+   "part": 1,
+   "use": "1부 4단계",
+   "style": "cel",
+   "ratio": "2:3",
+   "conversation": "03_1부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "g1_collage5.webp",
+   "part": 1,
+   "use": "1부 참고 갤러리",
+   "style": "cel",
+   "ratio": "1:1",
+   "conversation": "04_1부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g1_wall_sia.webp",
+   "part": 1,
+   "use": "1부 참고 갤러리",
+   "style": "cel",
+   "ratio": "9:16",
+   "conversation": "04_1부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g1_wall_haru.webp",
+   "part": 1,
+   "use": "1부 참고 갤러리",
+   "style": "cel",
+   "ratio": "9:16",
+   "conversation": "04_1부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g1_wall_moa.webp",
+   "part": 1,
+   "use": "1부 참고 갤러리",
+   "style": "cel",
+   "ratio": "9:16",
+   "conversation": "04_1부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g1_phone2.webp",
+   "part": 1,
+   "use": "1부 참고 갤러리",
+   "style": "cel",
+   "ratio": "16:9",
+   "conversation": "05_1부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "g1_gekiga3.webp",
+   "part": 1,
+   "use": "1부 참고 갤러리",
+   "style": "gekiga",
+   "ratio": "4:3",
+   "conversation": "05_1부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "g1_chase.webp",
+   "part": 1,
+   "use": "1부 참고 갤러리",
+   "style": "cel",
+   "ratio": "1:1",
+   "conversation": "05_1부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "g1_duo.webp",
+   "part": 1,
+   "use": "1부 참고 갤러리",
+   "style": "composite",
+   "ratio": "16:9",
+   "conversation": "05_1부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "s2_1_doodle.webp",
+   "part": 2,
+   "use": "2부 1단계",
+   "style": "pen",
+   "ratio": "3:4",
+   "conversation": "07_2부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s2_2_flat.webp",
+   "part": 2,
+   "use": "2부 2단계",
+   "style": "flat",
+   "ratio": "3:4",
+   "conversation": "07_2부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s2_3_pose.webp",
+   "part": 2,
+   "use": "2부 3단계",
+   "style": "skeleton",
+   "ratio": "9:16",
+   "conversation": "07_2부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s2_4_heat.webp",
+   "part": 2,
+   "use": "2부 4단계",
+   "style": "heatmap",
+   "ratio": "9:16",
+   "conversation": "07_2부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "g2_sheet.webp",
+   "part": 2,
+   "use": "2부 참고 갤러리",
+   "style": "cel",
+   "ratio": "2:3",
+   "conversation": "08_2부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "g2_book.webp",
+   "part": 2,
+   "use": "2부 참고 갤러리",
+   "style": "cel",
+   "ratio": "4:5",
+   "conversation": "08_2부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "g2_bookphoto.webp",
+   "part": 2,
+   "use": "2부 참고 갤러리",
+   "style": "photo",
+   "ratio": "3:4",
+   "conversation": "08_2부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "g2_vn.webp",
+   "part": 2,
+   "use": "2부 참고 갤러리",
+   "style": "vn",
+   "ratio": "2:1",
+   "conversation": "08_2부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "g2_plush.webp",
+   "part": 2,
+   "use": "2부 참고 갤러리",
+   "style": "plushphoto",
+   "ratio": "3:4",
+   "conversation": "08_2부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "g2_package.webp",
+   "part": 2,
+   "use": "2부 참고 갤러리",
+   "style": "photo",
+   "ratio": "1:1",
+   "conversation": "08_2부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "s3_1_select.webp",
+   "part": 3,
+   "use": "3부 1단계",
+   "style": "cel",
+   "ratio": "1:1",
+   "conversation": "10_3부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s3_2_doodles.webp",
+   "part": 3,
+   "use": "3부 2단계",
+   "style": "rough",
+   "ratio": "1:1",
+   "conversation": "10_3부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s3_3_front.webp",
+   "part": 3,
+   "use": "3부 3단계",
+   "style": "cel",
+   "ratio": "2:5",
+   "conversation": "10_3부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s3_4_bench.webp",
+   "part": 3,
+   "use": "3부 4단계",
+   "style": "gloss",
+   "ratio": "9:16",
+   "conversation": "10_3부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "g3_sofa.webp",
+   "part": 3,
+   "use": "3부 참고 갤러리",
+   "style": "gloss",
+   "ratio": "9:16",
+   "conversation": "11_3부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g3_spring.webp",
+   "part": 3,
+   "use": "3부 참고 갤러리",
+   "style": "gloss",
+   "ratio": "9:16",
+   "conversation": "11_3부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g3_stand.webp",
+   "part": 3,
+   "use": "3부 참고 갤러리",
+   "style": "cel",
+   "ratio": "2:5",
+   "conversation": "11_3부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g3_profile.webp",
+   "part": 3,
+   "use": "3부 참고 갤러리",
+   "style": "gloss",
+   "ratio": "1:2",
+   "conversation": "11_3부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g3_rain.webp",
+   "part": 3,
+   "use": "3부 참고 갤러리",
+   "style": "rough",
+   "ratio": "1:1",
+   "conversation": "11_3부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g3_coat.webp",
+   "part": 3,
+   "use": "3부 참고 갤러리",
+   "style": "gloss",
+   "ratio": "2:3",
+   "conversation": "12_3부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "g3_office.webp",
+   "part": 3,
+   "use": "3부 참고 갤러리",
+   "style": "semi",
+   "ratio": "2:3",
+   "conversation": "12_3부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "g3_point.webp",
+   "part": 3,
+   "use": "3부 참고 갤러리",
+   "style": "gloss",
+   "ratio": "3:4",
+   "conversation": "12_3부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "g3_sport.webp",
+   "part": 3,
+   "use": "3부 참고 갤러리",
+   "style": "gloss",
+   "ratio": "2:3",
+   "conversation": "12_3부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "s4_1_hair4.webp",
+   "part": 4,
+   "use": "4부 1단계",
+   "style": "rough",
+   "ratio": "3:4",
+   "conversation": "14_4부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s4_2_hair9.webp",
+   "part": 4,
+   "use": "4부 2단계",
+   "style": "cel",
+   "ratio": "4:5",
+   "conversation": "14_4부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s4_3_expr20.webp",
+   "part": 4,
+   "use": "4부 3단계",
+   "style": "cel",
+   "ratio": "4:5",
+   "conversation": "14_4부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s4_4_steps.webp",
+   "part": 4,
+   "use": "4부 4단계",
+   "style": "cel",
+   "ratio": "4:5",
+   "conversation": "14_4부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "g4_pat.webp",
+   "part": 4,
+   "use": "4부 참고 갤러리",
+   "style": "cel",
+   "ratio": "3:4",
+   "conversation": "15_4부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g4_react4.webp",
+   "part": 4,
+   "use": "4부 참고 갤러리",
+   "style": "cel",
+   "ratio": "4:5",
+   "conversation": "15_4부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g4_hoodie2.webp",
+   "part": 4,
+   "use": "4부 참고 갤러리",
+   "style": "rough",
+   "ratio": "1:1",
+   "conversation": "15_4부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g4_expect.webp",
+   "part": 4,
+   "use": "4부 참고 갤러리",
+   "style": "cg3d",
+   "ratio": "1:1",
+   "conversation": "15_4부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g4_point.webp",
+   "part": 4,
+   "use": "4부 참고 갤러리",
+   "style": "cel",
+   "ratio": "4:5",
+   "conversation": "16_4부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "g4_bighead.webp",
+   "part": 4,
+   "use": "4부 참고 갤러리",
+   "style": "cel",
+   "ratio": "5:7",
+   "conversation": "16_4부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "g4_snake.webp",
+   "part": 4,
+   "use": "4부 참고 갤러리",
+   "style": "cel",
+   "ratio": "5:6",
+   "conversation": "16_4부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "s5_1_maid.webp",
+   "part": 5,
+   "use": "5부 1단계",
+   "style": "cel",
+   "ratio": "5:7",
+   "conversation": "18_5부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s5_2_booth.webp",
+   "part": 5,
+   "use": "5부 2단계",
+   "style": "semi",
+   "ratio": "2:3",
+   "conversation": "18_5부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s5_3_winter.webp",
+   "part": 5,
+   "use": "5부 3단계",
+   "style": "gloss",
+   "ratio": "2:3",
+   "conversation": "18_5부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s5_4_store.webp",
+   "part": 5,
+   "use": "5부 4단계",
+   "style": "cel",
+   "ratio": "1:1",
+   "conversation": "18_5부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "g5_collab.webp",
+   "part": 5,
+   "use": "5부 참고 갤러리",
+   "style": "cel",
+   "ratio": "9:16",
+   "conversation": "19_5부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g5_suit.webp",
+   "part": 5,
+   "use": "5부 참고 갤러리",
+   "style": "semi",
+   "ratio": "2:3",
+   "conversation": "19_5부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g5_knight.webp",
+   "part": 5,
+   "use": "5부 참고 갤러리",
+   "style": "semi",
+   "ratio": "3:4",
+   "conversation": "19_5부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g5_lnovel.webp",
+   "part": 5,
+   "use": "5부 참고 갤러리",
+   "style": "retro80",
+   "ratio": "4:5",
+   "conversation": "19_5부_참고갤러리_1",
+   "status": "요청함"
+  },
+  {
+   "file": "g5_grass.webp",
+   "part": 5,
+   "use": "5부 참고 갤러리",
+   "style": "gloss",
+   "ratio": "1:1",
+   "conversation": "20_5부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "g5_window.webp",
+   "part": 5,
+   "use": "5부 참고 갤러리",
+   "style": "gloss",
+   "ratio": "9:16",
+   "conversation": "20_5부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "g5_kneel.webp",
+   "part": 5,
+   "use": "5부 참고 갤러리",
+   "style": "gloss",
+   "ratio": "4:9",
+   "conversation": "20_5부_참고갤러리_2",
+   "status": "요청함"
+  },
+  {
+   "file": "s6_1_six.webp",
+   "part": 6,
+   "use": "6부 1단계",
+   "style": "flat",
+   "ratio": "1:1",
+   "conversation": "22_6부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s6_2_doors.webp",
+   "part": 6,
+   "use": "6부 2단계",
+   "style": "cel",
+   "ratio": "1:1",
+   "conversation": "22_6부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s6_3_react.webp",
+   "part": 6,
+   "use": "6부 3단계",
+   "style": "dressup",
+   "ratio": "1:1",
+   "conversation": "22_6부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s6_4_eyes.webp",
+   "part": 6,
+   "use": "6부 4단계",
+   "style": "gekiga",
+   "ratio": "2:3",
+   "conversation": "22_6부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "g6_brawl.webp",
+   "part": 6,
+   "use": "6부 참고 갤러리",
+   "style": "cel",
+   "ratio": "3:2",
+   "conversation": "23_6부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "g6_uiux.webp",
+   "part": 6,
+   "use": "6부 참고 갤러리",
+   "style": "semi",
+   "ratio": "1:1",
+   "conversation": "23_6부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "g6_sketch.webp",
+   "part": 6,
+   "use": "6부 참고 갤러리",
+   "style": "manga_bw",
+   "ratio": "4:3",
+   "conversation": "23_6부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "g6_yellow.webp",
+   "part": 6,
+   "use": "6부 참고 갤러리",
+   "style": "tvyellow",
+   "ratio": "1:1",
+   "conversation": "23_6부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "g6_press.webp",
+   "part": 6,
+   "use": "6부 참고 갤러리",
+   "style": "photo",
+   "ratio": "4:5",
+   "conversation": "23_6부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "s7_1_welcome.webp",
+   "part": 7,
+   "use": "7부 1단계",
+   "style": "crowd",
+   "ratio": "16:9",
+   "conversation": "26_7부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s7_2_poster.webp",
+   "part": 7,
+   "use": "7부 2단계",
+   "style": "semi",
+   "ratio": "9:16",
+   "conversation": "26_7부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "s7_3_sheet.webp",
+   "part": 7,
+   "use": "7부 3단계",
+   "style": "rough",
+   "ratio": "3:2",
+   "conversation": "25_7부_노을설정시트_가장먼저",
+   "status": "요청함"
+  },
+  {
+   "file": "s7_4_magazine.webp",
+   "part": 7,
+   "use": "7부 4단계",
+   "style": "cel",
+   "ratio": "3:4",
+   "conversation": "26_7부_본문",
+   "status": "요청함"
+  },
+  {
+   "file": "g7_expr.webp",
+   "part": 7,
+   "use": "7부 갤러리",
+   "style": "cel",
+   "ratio": "4:5",
+   "conversation": "27_7부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "g7_figure.webp",
+   "part": 7,
+   "use": "7부 갤러리",
+   "style": "toy3d",
+   "ratio": "1:1",
+   "conversation": "27_7부_참고갤러리",
+   "status": "요청함"
+  },
+  {
+   "file": "m1_1b.webp",
+   "part": 1,
+   "use": "1부 직접 만들기 1 B",
+   "style": "composite",
+   "ratio": "2:1",
+   "conversation": "06_1부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m1_2b.webp",
+   "part": 1,
+   "use": "1부 직접 만들기 2 B",
+   "style": "cel",
+   "ratio": "2:3",
+   "conversation": "06_1부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m2_1b.webp",
+   "part": 2,
+   "use": "2부 직접 만들기 1 B",
+   "style": "pen",
+   "ratio": "3:4",
+   "conversation": "09_2부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m2_2b.webp",
+   "part": 2,
+   "use": "2부 직접 만들기 2 B",
+   "style": "cel",
+   "ratio": "9:16",
+   "conversation": "09_2부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m3_1b.webp",
+   "part": 3,
+   "use": "3부 직접 만들기 1 B",
+   "style": "cel",
+   "ratio": "2:5",
+   "conversation": "13_3부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m3_2b.webp",
+   "part": 3,
+   "use": "3부 직접 만들기 2 B",
+   "style": "gloss",
+   "ratio": "9:16",
+   "conversation": "13_3부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m4_1b.webp",
+   "part": 4,
+   "use": "4부 직접 만들기 1 B",
+   "style": "cel",
+   "ratio": "4:5",
+   "conversation": "17_4부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m4_2b.webp",
+   "part": 4,
+   "use": "4부 직접 만들기 2 B",
+   "style": "cel",
+   "ratio": "4:5",
+   "conversation": "17_4부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m5_1b.webp",
+   "part": 5,
+   "use": "5부 직접 만들기 1 B",
+   "style": "cel",
+   "ratio": "1:1",
+   "conversation": "21_5부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m5_2b.webp",
+   "part": 5,
+   "use": "5부 직접 만들기 2 B",
+   "style": "cel",
+   "ratio": "5:7",
+   "conversation": "21_5부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m6_1b.webp",
+   "part": 6,
+   "use": "6부 직접 만들기 1 B",
+   "style": "flat",
+   "ratio": "1:1",
+   "conversation": "24_6부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m6_2b.webp",
+   "part": 6,
+   "use": "6부 직접 만들기 2 B",
+   "style": "dressup",
+   "ratio": "1:1",
+   "conversation": "24_6부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m7_1b.webp",
+   "part": 7,
+   "use": "7부 직접 만들기 1 B",
+   "style": "rough",
+   "ratio": "3:2",
+   "conversation": "28_7부_직접만들기B",
+   "status": "요청함"
+  },
+  {
+   "file": "m7_2b.webp",
+   "part": 7,
+   "use": "7부 직접 만들기 2 B",
+   "style": "cel",
+   "ratio": "3:4",
+   "conversation": "28_7부_직접만들기B",
+   "status": "요청함"
+  }
+ ]
+}

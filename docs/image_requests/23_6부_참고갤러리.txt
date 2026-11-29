@@ -1,0 +1,62 @@
+# 대화 23 · 6부_참고갤러리 · 5장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: jupanbot_ref_genspark_v0.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, sia_anime_base.png, sia_sheet.png, haru_anime_base.png, haru_sheet.png
+
+==================== g6_brawl.webp (6부 참고 갤러리 · 참고 원본 64번의 콘셉트·포즈·화풍)
+그림 설명: 베개 싸움이 벌어진 연구실 — 머리 대신 둥근 기호 판을 쓴 연구원들이 엉켜 싸우고, 앞의 주판봇은 의자에 기대 뒷짐 지고 구경하는 장면
+
+Illustration, wide 3:2.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a messy lab room full of flying paper; about ten adult lab staff with round blank colored circle masks over their faces (each circle a different plain color with a simple geometric shape, no logos) wrestle and pillow-fight; in the foreground AbaBot sits relaxed in an office chair seen from behind with hands behind its head
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g6_uiux.webp (6부 참고 갤러리 · 참고 원본 39번의 콘셉트·포즈·화풍)
+그림 설명: 두 단 비교 — 위는 깔끔한 애니풍의 모아, 아래는 막 일어나 머리가 사방으로 뻗친 박사의 반실사 얼굴
+
+Illustration, square 1:1.
+Art style: semi-realistic anime illustration, soft painterly shading, realistic skin tones and fabric texture, cinematic lighting.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: two stacked panels with an empty white area on the right of each (no text): TOP, a neat clean anime-style Moa leaning forward over a desk with a gentle smile; BOTTOM, the Professor's semi-realistic face just woken up, hair sticking out wildly in every direction, tired blank stare, no glasses
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing white camisole dress layered over a white t-shirt
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g6_sketch.webp (6부 참고 갤러리 · 참고 원본 66번의 콘셉트·포즈·화풍)
+그림 설명: 회색 러프 만화 두 장면 — 왼쪽은 휴대전화로 셀카를 찍는 모아, 오른쪽은 그 사진을 받아 보고 눈을 감고 행복해하는 시아
+
+Illustration, wide 4:3.
+Art style: black-and-white manga screentone page, hard ink lines, halftone dots, dramatic speed lines.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a rough grayscale manga sketch page with a hand-drawn panel border: LEFT, Moa sits hugging one knee and takes a selfie with a phone near her face, smiling; small round icon of Moa in the corner; RIGHT, Sia looks at her phone with closed eyes and a dreamy blissful smile, little sparkle and heart marks around; empty speech areas (no text)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing loose oversized jacket over a tank top and long sweatpants
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing loose t-shirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g6_yellow.webp (6부 참고 갤러리 · 참고 원본 62번의 콘셉트·포즈·화풍)
+그림 설명: 노란 피부 TV 만화풍 두 단 — 위는 고전 대수책을 들고 놀란 박사, 아래는 두꺼운 현대 대수책을 들고 멍해진 박사
+
+Illustration, square 1:1.
+Art style: flat American TV-cartoon look — every character drawn with bright yellow skin, bold uniform black outlines, big round white eyes with dot pupils, simple flat colors, overbite mouths. (Our own characters keep their own hair, outfits and accessories.)
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: two stacked panels in a pink-walled living room with a corner cabinet: TOP, the Professor sits on a sofa holding an old algebra book with a painted portrait cover, eyes wide in surprise; BOTTOM, the Professor sits deep in the sofa holding a thick black modern-algebra book with colorful overlapping circles on the cover, staring blankly; a blank white card floats in each panel where a formula would go (no text)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g6_press.webp (6부 참고 갤러리 · 참고 원본 15번의 콘셉트·포즈·화풍)
+그림 설명: 기자회견 탁자 사진처럼 — 노란 우비의 하루 피규어를 손으로 소개하는 박사, 마이크와 종이 더미
+
+Photograph, vertical 4:5.
+Art style: photograph of a real object on a real desk, natural indoor light, slight phone-camera grain.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a press-conference table with a microphone and papers, a dark blue backdrop: the Professor sits behind the table and gestures toward a small vinyl figure of Haru standing on the table (toy proportions, big head, yellow raincoat with hood up, green rain boots, holding a little shepherd-style staff); realistic photo lighting, the Professor drawn semi-realistically
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+The figure is our character Haru as a toy object.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

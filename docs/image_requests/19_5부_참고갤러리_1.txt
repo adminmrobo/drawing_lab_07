@@ -1,0 +1,52 @@
+# 대화 19 · 5부_참고갤러리_1 · 4장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, moa_anime_base.png, moa_sheet.png, sia_anime_base.png, sia_sheet.png, doctor_sheet.png, jupanbot_ref_genspark_v0.png
+
+==================== g5_collab.webp (5부 참고 갤러리 · 참고 원본 37번의 콘셉트·포즈·화풍)
+그림 설명: 대각선으로 나뉜 배경화면 — 위는 사탕을 향해 손을 뻗는 하루, 아래는 막대 사탕을 물고 혀를 내민 모아(둘 다 빨간 재킷)
+
+Illustration, tall vertical 9:16.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a phone wallpaper split diagonally by a black stripe: TOP half on a lilac grid background, Haru reaches out toward a floating pink lollipop with a surprised face; BOTTOM half on a pink grid background, Moa holds a pink lollipop and sticks her tongue out playfully
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing red jacket over a white shirt and black tie
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing red jacket over a white shirt and black tie
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g5_suit.webp (5부 참고 갤러리 · 참고 원본 44번의 콘셉트·포즈·화풍)
+그림 설명: 붉은 몸에 맞는 실험 슈트의 시아 반실사 클로즈업 — 어깨 패드, 목의 장치, 가슴에 초파리 문양
+
+Illustration, vertical 2:3.
+Art style: semi-realistic anime illustration, soft painterly shading, realistic skin tones and fabric texture, cinematic lighting.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a dramatic semi-realistic close-up portrait with warm red light and flying hair strands: Sia looks straight at the viewer with a serious expression
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a red and black protective lab test suit with rounded shoulder pads, a black collar device and a small fruit-fly emblem on the shoulder (our own design, no numbers)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g5_knight.webp (5부 참고 갤러리 · 참고 원본 74번의 콘셉트·포즈·화풍)
+그림 설명: 푸른 하늘 아래 판금 갑옷의 모아가 장난감 칼을 치켜들고, 앞쪽에 연극용 판지 괴물 소품이 흐릿하게 보이는 장면
+
+Illustration, vertical 3:4.
+Art style: semi-realistic anime illustration, soft painterly shading, realistic skin tones and fabric texture, cinematic lighting.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a bright blue sky with sun flare and an airplane far away; Moa in shining plate armor over a long white tabard raises a toy foam sword with a big fearless laugh, reaching her other hand forward; in the blurry foreground, a cardboard stage-play monster hand and a painted cardboard dragon head (props); camera at chest height
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing silver plate armor with chainmail sleeves over a long white and teal tabard, leather belt with a small fruit-fly plush pouch
+No blood, no injuries; the sword is a foam stage prop.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g5_lnovel.webp (5부 참고 갤러리 · 참고 원본 50번의 콘셉트·포즈·화풍)
+그림 설명: 80년대 셀 애니풍 표지 구도 — 팔짱 끼고 서로 노려보는 시아와 모아, 뒤에 투구 쓴 두 사람
+
+Illustration, vertical 4:5.
+Art style: 1980s TV-anime cel look with thick outlines, flat colors, slightly faded film colors, bold orange-red brush title space left blank.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a light-novel cover composition on white: Sia (left) and Moa (right) stand back to back with arms crossed, glaring at each other with open-mouth arguing faces; behind them, the Professor in a silver visor helmet and a red military-style jacket (left) and AbaBot wearing a silver visor helmet (right); large empty areas at the top and right where a red brush title would go
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing burgundy jacket over a lavender frilled blouse and a long burgundy skirt
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing coral-pink fitted uniform-style jacket with a gold zipper line and a black belt, white trousers
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

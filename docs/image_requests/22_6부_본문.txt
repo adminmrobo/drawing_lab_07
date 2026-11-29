@@ -1,0 +1,54 @@
+# 대화 22 · 6부_본문 · 4장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, fruitfly_sprites_6.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png
+
+==================== s6_1_six.webp (6부 1단계 · 참고 원본 70번의 콘셉트·포즈·화풍)
+그림 설명: 여섯 컷 연대기 — 책상 앞의 하루가 해마다 일하는 방식이 바뀌고 작은 주황 초파리 조수들이 점점 늘어나는 이야기
+
+Illustration, square 1:1.
+Art style: minimal flat illustration, thin brown outlines, only 4–5 flat colors, no shading, lots of empty pale cream space, calm deadpan humor.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a 2×3 comic grid with an empty white title strip above each panel (no text); the same Haru in every panel: 1) typing at a desktop computer with a coffee mug, 2) relaxing on a beanbag with a laptop and bubble tea, 3) pointing while five tiny orange fruit-fly helpers type on small laptops, 4) giving instructions to one big orange fruit-fly leader who directs four small ones, 5) sitting alone on the floor sadly with a box of desk items while the fruit-flies work, 6) the fruit-flies playfully bonk Haru with spoons as she falls back crying comically
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing black hoodie and dark jeans in every panel
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Draw the helpers as tiny cute orange fruit flies (not starburst shapes).
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s6_2_doors.webp (6부 2단계 · 참고 원본 58번의 콘셉트·포즈·화풍)
+그림 설명: 두 단 복도 장면 — 문 세 곳에서 시아·모아·박사가 고개를 내밀고, 하루가 넷째 문을 두드리자 색종이가 터져 나와 하루가 뒤로 넘어지는 개그
+
+Illustration, square 1:1.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: two stacked panels of the same hallway with four doors: TOP, Sia, Moa and the Professor peek out of the first three doors with curious smiles while Haru knocks on the fourth door; a red carpet runner on the floor; BOTTOM, the fourth door bursts open with a confetti cannon blast and Haru tumbles backward comically, the three still peeking; plain door signs without any symbols
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s6_3_react.webp (6부 3단계 · 참고 원본 25번의 콘셉트·포즈·화풍)
+그림 설명: 경기장 배경 두 줄 반응 — 위 줄은 시무룩한 시아와 신난 모아, 아래 줄은 울상이 된 시아와 기뻐 우는 모아(아래 줄 모아만 귀마개가 바뀌어 있음)
+
+Illustration, square 1:1.
+Art style: simple dress-up-game 3D render look, smooth toon shading, slightly stiff poses, normal adult proportions shown from the chest up.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: two rows in front of a blurred stadium with red seats and green grass; in each row Sia (left) and Moa (right) are shown from the chest up; TOP row: Sia gritting her teeth unhappily, Moa smiling brightly; BOTTOM row: Sia crying with tear streaks, Moa crying happy tears with closed eyes; a white empty box at the left of each row (no text)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing white shirt and a dark ribbon
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing dark jacket
+Deliberate inconsistency for the lesson: in the BOTTOM row only, Moa wears round fluffy bread-shaped earmuffs that she did not wear in the top row.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s6_4_eyes.webp (6부 4단계 · 참고 원본 36번의 콘셉트·포즈·화풍)
+그림 설명: 극화체 위아래 집중선 사이로 화면을 노려보는 하루의 눈 클로즈업 — 가운데에 경고 줄이 가득한 빈 창
+
+Illustration, vertical 2:3.
+Art style: dramatic Korean action-webtoon style, heavy black ink, sharp hatching, intense close-up, radial speed lines, slightly muted colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: an extreme close-up of Haru's intense wide eyes and furrowed brows between two black-and-white radial speed-line bursts at the top and bottom; across her face floats a light computer warning list window filled with small yellow triangle icons and gray bars (no readable text)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

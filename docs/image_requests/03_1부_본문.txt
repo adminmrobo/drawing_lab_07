@@ -1,0 +1,58 @@
+# 대화 03 · 1부_본문 · 4장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, fruitfly_sprites_6.png, jupanbot_ref_genspark_v0.png
+
+==================== s1_1_grid.webp (1부 1단계 · 참고 원본 49번의 콘셉트·포즈·화풍)
+그림 설명: 같은 은빛 가발을 쓴 하루·시아·모아가 세 번씩 나오는 아홉 장 얼굴 격자 — 머리색이 같아지니 누가 누군지 헷갈리는 그림
+
+Illustration, square 1:1.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a 3×3 grid of nine square anime portrait shots with thin white gutters, like a 'which one is which' comparison grid; it is 'wig day' so Haru, Sia and Moa each appear three times all wearing the SAME long silver-white wig with blue eyes, in shuffled order, different backgrounds per tile (classroom-free indoor lab, blue sky, window); only small clues remain (Haru's two buns poke out, Moa's ribbon on her left ear, Sia has nothing)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing white lab coat
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing white lab coat
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing white lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s1_2_group.webp (1부 2단계 · 참고 원본 55번의 콘셉트·포즈·화풍)
+그림 설명: 위에서 내려다본 단체 사진 — 연구실 사람들이 비슷한 사람끼리 세 무리로 모여 손을 흔드는 장면
+
+Illustration, vertical 3:4.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a high-angle group photo looking down at a crowd running toward the camera and waving, like a cheerful anime key-visual group shot; nine lab members naturally form three small clusters: Haru with two pink-haired lab helpers, Sia with two black-haired lab helpers, Moa with two beige-haired lab helpers (helpers are adult lab staff in plain lab coats, no faces of existing characters); the Professor, the Fruit Fly and AbaBot at the edges; white sheet background with faint graph-paper lines
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s1_3_band.webp (1부 3단계 · 참고 원본 67번의 콘셉트·포즈·화풍)
+그림 설명: 실사 초원 배경에 합성된 연구실 밴드 — 하루(기타)·시아(베이스)·모아(드럼)가 머리를 흔들어 얼굴이 가려져도 실루엣과 머리색으로 누구인지 보이는 그림
+
+Illustration, wide 2:1.
+Art style: anime characters composited onto a real photograph background — cel-shaded characters with soft realistic shadows on a photographic location.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: an outdoor band jam on dry grass in front of an old wooden barn (real photo background); Sia plays bass on the left, Moa plays drums in the back, Haru sings and plays electric guitar in front; everyone head-bangs so their faces are mostly hidden by flying hair — they can only be recognized by silhouette, hair color and accessories (Haru's two buns, Moa's headband and ribbon); amplifiers without brand names
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing black t-shirt with a small plain fruit-fly symbol (no letters) over her hoodie
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing black t-shirt with the same fruit-fly symbol, long black skirt
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing black t-shirt with the same fruit-fly symbol, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s1_4_selfie.webp (1부 4단계 · 참고 원본 9번의 콘셉트·포즈·화풍)
+그림 설명: 옥상에서 셀카를 찍으며 껴안은 하루·시아·모아 — 셋의 대표색(분홍·검정·베이지)이 겉옷 색까지 뚜렷하게 나뉜 그림
+
+Illustration, vertical 2:3.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a close three-person selfie on a rooftop with a chain-link fence and blue sky behind; Moa on the left smiles softly, Sia in the middle holds a pink phone toward the camera, Haru on the right hugs Sia laughing with eyes closed; each wears a jacket in her own signature color so the three color groups are clearly separated
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing pink knit cardigan over a white shirt
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black blazer over a gray turtleneck
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing beige trench jacket over her cardigan
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

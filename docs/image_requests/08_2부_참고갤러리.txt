@@ -1,0 +1,70 @@
+# 대화 08 · 2부_참고갤러리 · 6장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, fruitfly_sprites_6.png
+
+==================== g2_sheet.webp (2부 참고 갤러리 · 참고 원본 2번의 콘셉트·포즈·화풍)
+그림 설명: 하루 설정 시트 — 가운데 손을 허리에 얹은 뒷모습 전신, 왼쪽 옆모습, 오른쪽 표정 두 개
+
+Illustration, vertical 2:3.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a character design sheet on white: center, a full-body back view with hands on hips showing the long hair falling to the knees; left, a bust side profile; right, two small head shots (surprised with sparkle marks, embarrassed with a sweat drop); small sparkle and lightning doodles; the bottom-left corner left empty for a big number later (do not draw any number)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g2_book.webp (2부 참고 갤러리 · 참고 원본 21번의 콘셉트·포즈·화풍)
+그림 설명: 그리기 연습책 표지처럼 꾸민 그림 — 오른쪽에 블레이저 대신 랩코트를 휘날리는 하루 컬러 그림, 왼쪽 아래에 같은 인물의 연필 선화 여러 개
+
+Illustration, vertical 4:5.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a drawing-workbook cover layout without any letters: on the right a full-color Haru turning with a bright smile, one fist raised, lab coat flaring; on the left and bottom, several unfinished pencil line drawings of Haru's head from different angles (step-by-step practice sketches); a magenta band across the bottom left blank; a large blank area at top left where a title would go
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing white lab coat over a navy cardigan and a long plaid skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g2_bookphoto.webp (2부 참고 갤러리 · 참고 원본 54번의 콘셉트·포즈·화풍)
+그림 설명: 손에 든 그림 강좌책 사진 — 표지에 펜 태블릿을 든 하루와 꽃, 뒤로 책상 위 노란 인형과 초록 벌레 인형이 흐릿하게 보이는 사진
+
+Photograph, vertical 3:4.
+Art style: photograph of a real object on a real desk, natural indoor light, slight phone-camera grain.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a hand holds up a paperback drawing-tutorial book toward the camera in front of a work desk with a keyboard and cables; the cover art shows Haru holding a stylus over a tablet surrounded by bright flowers, with a tiny cheerful fruit-fly mascot in the corner; behind the book, blurry plush toys (a yellow round bird plush in a deerstalker hat and a green caterpillar plush); no letters anywhere on the cover
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g2_vn.webp (2부 참고 갤러리 · 참고 원본 41번의 콘셉트·포즈·화풍)
+그림 설명: 게임 대화 화면 — 왼쪽에 윙크하는 하루 서 있는 그림, 오른쪽에 빈 대화 창
+
+Illustration, wide 2:1.
+Art style: visual-novel game screen — a clean cel-shaded character sprite standing on the left over a soft white background, an empty rounded white dialogue panel on the right (left completely blank).
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Haru stands on the left from the waist up with one hand on her hip, winking and smiling, in a plain summer camisole dress layered over a white t-shirt; the right side is an empty light-gray rounded panel with a thin scrollbar
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing pale yellow sleeveless dress layered over a white t-shirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g2_plush.webp (2부 참고 갤러리 · 참고 원본 69번의 콘셉트·포즈·화풍)
+그림 설명: 흐린 날 고속도로, 트럭 적재함에 묶여 실려 가는 거대한 하루 인형을 앞차 유리 너머로 찍은 사진
+
+Photograph, vertical 3:4.
+Art style: candid smartphone photograph taken through a car windshield on a cloudy highway day, slight reflections on the glass.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a huge sitting plush doll of Haru (chibi plush proportions, big round head, two bun cushions, embroidered blue eyes, simple smile) strapped with ropes onto the flatbed of a long truck driving ahead on a highway with green hills; the license plate area is blank
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g2_package.webp (2부 참고 갤러리 · 참고 원본 35번의 콘셉트·포즈·화풍)
+그림 설명: 마트 진열대의 큰 쌀 포대 사진 — 포대 앞면에 분홍 바탕의 하루 그림과 쌀알이 보이는 둥근 창
+
+Photograph, square 1:1.
+Art style: photograph of a real object on a real desk, natural indoor light, slight phone-camera grain.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a supermarket shelf photo of a big 10-kilogram paper rice sack standing among other sacks; the sack front shows a soft pink-toned illustration of Haru leaning casually with her hoodie, a round transparent window showing white rice grains, small heart doodles; all writing areas on the sack left blank
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

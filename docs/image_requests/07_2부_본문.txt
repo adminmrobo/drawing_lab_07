@@ -1,0 +1,47 @@
+# 대화 07 · 2부_본문 · 4장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png
+
+==================== s2_1_doodle.webp (2부 1단계 · 참고 원본 60번의 콘셉트·포즈·화풍)
+그림 설명: 종이에 볼펜으로 그린 하루 낙서를 휴대전화로 찍은 사진 — 번 두 개와 앞머리 줄 같은 핵심 선만 남은 아주 단순한 그림
+
+Illustration, vertical 3:4.
+Art style: a phone photo of a simple black ballpoint-pen doodle on slightly gray paper, shaky hand-drawn lines, soft window light and a blurry warm light spot at the edge of the photo.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a very simple doodle of Haru drawn with only about twenty pen lines: big round head, EXACTLY TWO buns on top shown as two small bumps, the center bangs streak shown as one filled stripe, round surprised eyes, a tiny body with one arm pointing sideways; the doodle is drawn on paper and photographed
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s2_2_flat.webp (2부 2단계 · 참고 원본 6번의 콘셉트·포즈·화풍)
+그림 설명: 색 네다섯 개로 줄인 플랫 그림 — 둥근 초파리 인형 더미 꼭대기에 무표정하게 앉은 하루
+
+Illustration, vertical 3:4.
+Art style: minimal flat illustration, thin brown outlines, only 4–5 flat colors, no shading, lots of empty pale cream space, calm deadpan humor.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a huge cone-shaped pile of identical round yellow fruit-fly plush toys (simple round bodies, red dot eyes) fills the lower picture; Haru sits calmly on the very top with her eyes closed and slightly blushing cheeks, one tiny plush sitting on her head; low camera from the bottom of the pile looking up at the whole mountain
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s2_3_pose.webp (2부 3단계 · 참고 원본 42번의 콘셉트·포즈·화풍)
+그림 설명: 왼쪽은 완성된 하루 그림, 오른쪽은 같은 자세의 색 골격선 — 골격 몇 점에서 그림을 되살리는 장면
+
+Illustration, tall vertical 9:16.
+Layout: two side-by-side halves — LEFT: a finished cel-shaded anime illustration; RIGHT: the matching pose skeleton drawn as bright colored straight lines and dots (OpenPose-style keypoint lines) on a pure black background.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: LEFT: Haru in a lively pose under a sunny tree, one arm stretched out to the side and the lab coat flaring behind her, waist-up three-quarter view; RIGHT: the matching keypoint skeleton of exactly that pose (head, shoulders, elbows, wrists, hips, knees) in colored lines on black
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s2_4_heat.webp (2부 4단계 · 참고 원본 4번의 콘셉트·포즈·화풍)
+그림 설명: 하루 전신 위에 열지도 색과 흐름 화살표를 겹친 그림 — 머리와 손끝처럼 되살리기 어려운 곳이 붉게 보이는 '복원 오차 지도'
+
+Illustration, tall vertical 9:16.
+Art style: clean anime full-body drawing on white, overlaid with a smooth rainbow heat-map color wash (blue–green–yellow–orange) like a fluid-simulation visualization, with thin dark gray curved arrows flowing past the figure from left to right.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Haru stands front-facing in a relaxed full-body pose; the heat-map wash is hottest (orange-red) on her face, two hair buns and fingertips, and cool (blue-green) on the plain coat and legs, like an error map
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

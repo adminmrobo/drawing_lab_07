@@ -1,0 +1,25 @@
+# 대화 17 · 4부_직접만들기B · 2장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: moa_anime_base.png, moa_sheet.png
+
+==================== m4_1b.webp (4부 직접 만들기 1 B · 참고 원본 48번의 콘셉트·포즈·화풍)
+그림 설명: 같은 격자를 '아홉 가지 다른 모습'으로만 요청한 그림 — 머리뿐 아니라 옷·표정·각도까지 함께 바뀐 결과
+
+Illustration, vertical 4:5.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a 3×3 grid of bust portraits of Moa on a warm yellow background showing 'nine different looks' (no instruction about what stays the same)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m4_2b.webp (4부 직접 만들기 2 B · 참고 원본 57번의 콘셉트·포즈·화풍)
+그림 설명: 네 단을 '점점 놀라게'로만 요청한 그림 — 둘째에서 셋째로 갑자기 크게 뛰거나 각도가 바뀐 결과
+
+Illustration, vertical 4:5.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: four stacked close-up strips of Moa's face getting 'more and more surprised' (no instruction to keep the same angle or equal steps)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing her cardigan outfit; in strip 1 she also wears a small black beret
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

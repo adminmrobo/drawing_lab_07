@@ -1,0 +1,48 @@
+# 대화 18 · 5부_본문 · 4장
+Genspark에서 새 대화를 열고, 아래 참고 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, haru_anime_base.png, haru_sheet.png, moa_anime_base.png, moa_sheet.png
+
+==================== s5_1_maid.webp (5부 1단계 · 참고 원본 27번의 콘셉트·포즈·화풍)
+그림 설명: 장식 액자 무늬 앞, 깃털 먼지떨이를 어깨에 걸치고 옆을 보며 웃는 시아 상반신
+
+Illustration, vertical 5:7.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a bust shot in front of an ornate beige line-art frame pattern: Sia holds a long feather duster over her shoulder with both hands, looking at the viewer with a small closed-mouth smile and a tiny sweat drop; slight grain texture, soft gray shading
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s5_2_booth.webp (5부 2단계 · 참고 원본 47번의 콘셉트·포즈·화풍)
+그림 설명: 밤의 공중전화 부스 안 — 녹색 전화로 통화하며 웃는 시아와 등을 보인 하루, 형광등 빛과 흐린 거리 불빛
+
+Illustration, vertical 2:3.
+Art style: semi-realistic anime illustration, soft painterly shading, realistic skin tones and fabric texture, cinematic lighting.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: inside a green public phone booth at night under a cold fluorescent light, rain-blurred city lights outside; Sia leans on the phone shelf holding a green receiver to her ear with a calm smile; Haru stands in the foreground seen from behind with a guitar case on her back; a vintage suitcase on the floor; camera at eye level (not from below)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing beige long coat over a gray vest and a long gray skirt, red tights, red newsboy cap
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing red and white varsity jacket over her hoodie, long dark skirt, black knee socks and boots
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s5_3_winter.webp (5부 3단계 · 참고 원본 52번의 콘셉트·포즈·화풍)
+그림 설명: 회색 바탕, 털 장식 하늘색 겨울 코트에 귀마개를 한 모아가 김 나는 머그 두 개를 들고 눈에서 빛을 내며 이를 드러내고 웃는 개그 장면
+
+Illustration, vertical 2:3.
+Art style: polished glossy digital anime illustration, detailed hair highlights, soft rim light, gentle bloom, high detail.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a dark gray studio background with a dramatic dark horizontal band; Moa stands holding two steaming mugs of cocoa raised at shoulder height like trophies, grinning widely with comically glowing pink eyes and two red light streaks from her eyes; camera at eye level, framed from the knees up
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing light blue double-breasted winter coat with white fur trim on the collar, cuffs and hem, white fluffy earmuffs, blue gloves, long white tights, brown boots
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s5_4_store.webp (5부 4단계 · 참고 원본 23번의 콘셉트·포즈·화풍)
+그림 설명: 편의점 계산대에서 컵라면 바코드를 찍으며 윙크하는 하루 — 남색 조끼에 회색 긴소매, 뒤로 진열대
+
+Illustration, square 1:1.
+Art style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.
+Match the attached reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a convenience-store checkout counter with shelves of plain unbranded boxes behind; Haru scans a cup-noodle container with a corded barcode scanner, winking with a sheepish grin and a sweat drop; a small empty thought bubble shape with a pressed-hands icon (no text)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing plain navy zip-up work vest with a teal stripe and a blank name tag, gray long-sleeve shirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for toys, figures, plush or doodles of them. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
