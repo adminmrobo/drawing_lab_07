@@ -263,3 +263,8 @@ details.gal{border:1px solid var(--rule);border-radius:12px;padding:10px 14px;ba
 details.gal summary{cursor:pointer;font-weight:700;color:var(--navy)}
 .realbox{border:1px solid #cfe3f7;background:#f4f9ff;border-radius:12px;padding:12px 16px;margin:14px 0}
 .realbox h4{margin:0 0 6px;color:var(--navy)}
+
+.panel .views{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted);width:100%}
+.panel.space3d svg{cursor:grab;max-height:520px}
+.panel.space3d svg:active{cursor:grabbing}
+.panel.space3d svg:focus{outline:2px solid var(--teal);outline-offset:2px}

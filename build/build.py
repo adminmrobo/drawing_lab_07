@@ -281,6 +281,19 @@ def step(P, i, s):
 </div></section>
 """
 
+def space(P):
+    sp = P.get("space")
+    if not sp:
+        return ""
+    look = "".join(f"<li>{E(x)}</li>" for x in sp["look"])
+    return f"""<section class="room" id="space"><div class="wrap"><div class="roomno">{P['no']}부 · 지도로 먼저 보기</div>
+<h2>{E(sp['title'])}</h2><p class="muted">{E(sp['sub'])}</p>
+{talk(sp['talk'])}
+<div class="panel space3d"><div class="ph"><b>3D 지도</b><small>{E(sp['note'])}</small></div><div id="pp-{sp['key']}" data-panel="{sp['key']}"></div><div class="ctrl">{sp['ctrl']}</div><div class="readout" aria-live="polite"></div></div>
+<div class="solve"><h4>이 지도에서 볼 것</h4><ol>{look}</ol><p class="hint">끌거나 손가락으로 밀면 돌아갑니다. 키보드는 그림을 누른 뒤 화살표 키를 씁니다. 점 위치는 설명을 위한 예시값입니다.</p></div>
+</div></section>
+"""
+
 GAL_LOOK = {
  1: [("한 사람만 나오는 콜라주에서도 실루엣·대표색이 그 사람을 말하나", "#s3"), ("여럿이 나오는 그림에서 누가 누구인지 거리(머리색·실루엣)로 갈리나", "#s1"), ("얼굴이 가려진 합주·극화 장면에서 무엇이 구별의 단서인가", "#s4")],
  2: [("시트·표지·화면 구도처럼 정보를 줄인 그림에서 번 두 개와 앞머리 줄이 남았나", "#s1"), ("인형·포장지처럼 크게 단순화해도 하루로 되살아나나", "#s2"), ("어디가 가장 먼저 무너졌나(오차가 몰린 곳)", "#s4")],
@@ -399,7 +412,7 @@ def flow_strip(cur=None, pre=""):
 def build_part(P):
     t = f"{SERIES} {P['no']}부 — {P['title']}"
     s = head(t, P["desc"], P["og"], P["file"])
-    navl = [(f"#{x['id']}", f"{k+1}단계") for k, x in enumerate(P["steps"])]
+    navl = ([("#space", "3D 지도")] if P.get("space") else []) + [(f"#{x['id']}", f"{k+1}단계") for k, x in enumerate(P["steps"])]
     navl += [("#gallery", "갤러리"), ("#make", "직접 만들기"), ("#judge", "평가"), ("#sum", "정리"), (P["next"][0], "다음 →")]
     s += nav(navl)
     s += cover(P["cover_key"], P["cover_cap"], P["cover_cast"])
@@ -408,6 +421,7 @@ def build_part(P):
 <section><div class="wrap">{three(*P['three'], ABBR)}</div></section>
 <section><div class="wrap"><h2>오늘의 과제</h2>{talk(P['intro'])}{flow_strip(P['no'])}</div></section>
 """
+    s += space(P)
     for k, st in enumerate(P["steps"]):
         s += step(P, k + 1, st)
     s += gallery(P)
@@ -536,7 +550,7 @@ def build_practice():
     open(os.path.join(ROOT, "practice", "index.html"), "w").write(s)
 
 if __name__ == "__main__":
-    JS = ["js_base.js", "js_practice_util.js", "js_tools.js", "js_panels.js", "js_practice.js", "js_tail.js"]
+    JS = ["js_base.js", "js_practice_util.js", "js_tools.js", "js_panels.js", "js_space3d.js", "js_practice.js", "js_tail.js"]
     os.makedirs(os.path.join(ROOT, "practice"), exist_ok=True)
     open(os.path.join(ROOT, "assets", "panels.js"), "w").write("".join(open(os.path.join(ROOT, "build", f)).read() for f in JS))
     build_index()
