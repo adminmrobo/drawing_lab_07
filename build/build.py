@@ -142,7 +142,8 @@ def footer(pre=""):
 <div class="tbl"><table><thead><tr><th>#</th><th>자료</th><th>어디에 썼나</th></tr></thead><tbody>{refs}</tbody></table></div>
 <h3>예시값·설명용 숫자</h3>
 <p>머리색 밝기·실루엣 크기 같은 특징 값, 점 18개·30개, 실루엣 모양, 외곽선 점 72개, 골격 13점, 장면 12장, 고정값 후보, 축마다의 양(3.1·1.9 …), 머리 모양·표정 값, 요청서 12장, 컷 거리, 그림 지문, 밀도 지도의 점과 폭, 판정 기준(0.2·85%·60°·0.03·75%·2배·6자리·0.5·0.25·0.45), 평가단 점수는 모두 원리를 보이기 위한 예시값입니다. 실제 데이터·도구·작품마다 다릅니다.</p>
-<p>이 편은 비지도학습의 원리를 캐릭터 만들기에 빌려 쓴 해설입니다. '외곽선 점 줄이기'와 오토인코더, '고정값 세 줄'과 주성분, 프롬프트의 '이것만 바꿔'와 잠재 공간 보간처럼, 비유인 부분은 각 단계의 '주의할 점'에 따로 밝혔습니다.</p>
+<p>이 편의 ‘얼굴 엔진’은 표정 그림 91장을 이름표 없이 배운 주성분 모델로, 얼굴 연구의 고유 얼굴 방식(Turk·Pentland 1991)과 같은 원리입니다. 큰 생성 AI의 구조 설명은 잠재 확산 모델(Rombach 외 2022)을 기준으로 했습니다.</p>
+<p>이 편은 비지도학습의 원리를 캐릭터 만들기에도 빌려 씁니다. '외곽선 점 줄이기'와 오토인코더, '고정값 세 줄'과 주성분, 프롬프트의 '이것만 바꿔'와 잠재 공간 보간처럼, 비유인 부분은 각 단계의 '주의할 점'에 따로 밝혔습니다.</p>
 <p>등장인물은 모두 성인입니다(하루·시아·모아·노을은 20대, 박사는 30대 성인 남성). 다른 작품의 캐릭터·로고·고유 의상 디자인은 그리지 않습니다.</p>
 <p>캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다. 캐릭터 그림: <a href="{CHARREPO}">fruitfly-lab-expressions</a>.</p>
 <p>글 · 안상선 ((주)M-Robo 대표) · <a href="{AUTHOR_URL}">저자 소개</a> · {DATE} · {VER}</p>
@@ -281,16 +282,28 @@ def step(P, i, s):
 </div></section>
 """
 
-def space(P):
-    sp = P.get("space")
+def space(P, key="space"):
+    sp = P.get(key)
     if not sp:
         return ""
+    if key == "engine":
+        return engine_room(P, sp)
     look = "".join(f"<li>{E(x)}</li>" for x in sp["look"])
     return f"""<section class="room" id="space"><div class="wrap"><div class="roomno">{P['no']}부 · 지도로 먼저 보기</div>
 <h2>{E(sp['title'])}</h2><p class="muted">{E(sp['sub'])}</p>
 {talk(sp['talk'])}
 <div class="panel space3d"><div class="ph"><b>3D 지도</b><small>{E(sp['note'])}</small></div><div id="pp-{sp['key']}" data-panel="{sp['key']}"></div><div class="ctrl">{sp['ctrl']}</div><div class="readout" aria-live="polite"></div></div>
 <div class="solve"><h4>이 지도에서 볼 것</h4><ol>{look}</ol><p class="hint">끌거나 손가락으로 밀면 돌아갑니다. 키보드는 그림을 누른 뒤 화살표 키를 씁니다. 점 위치는 설명을 위한 예시값입니다.</p></div>
+</div></section>
+"""
+
+def engine_room(P, sp):
+    look = "".join(f"<li>{E(x)}</li>" for x in sp["look"])
+    return f"""<section class="room engine" id="engine"><div class="wrap"><div class="roomno">{P['no']}부 · 엔진실 — 비지도학습이 직접 그린다</div>
+<h2>{E(sp['title'])}</h2><p class="muted">{E(sp['sub'])}</p>
+{talk(sp['talk'])}
+<div class="panel"><div class="ph"><b>얼굴 엔진</b><small>{E(sp['note'])}</small></div><div id="pp-{sp['key']}" data-panel="{sp['key']}"></div><div class="ctrl">{sp['ctrl']}</div><div class="readout" aria-live="polite"></div></div>
+<div class="solve"><h4>엔진실에서 볼 것</h4><ol>{look}</ol><p class="hint">얼굴 엔진은 표정 그림 91장(7명 × 13장)을 이름표 없이 배운 작은 모델입니다. 그림 한 장(40×40, 숫자 4800개)을 숫자 24개로 줄였다가 다시 그림으로 되살립니다(주성분 분석 = 가장 단순한 오토인코더). 아래 숫자는 예시값이 아니라 이 엔진으로 실제로 계산한 값입니다.</p></div>
 </div></section>
 """
 
@@ -412,7 +425,7 @@ def flow_strip(cur=None, pre=""):
 def build_part(P):
     t = f"{SERIES} {P['no']}부 — {P['title']}"
     s = head(t, P["desc"], P["og"], P["file"])
-    navl = ([("#space", "3D 지도")] if P.get("space") else []) + [(f"#{x['id']}", f"{k+1}단계") for k, x in enumerate(P["steps"])]
+    navl = ([("#space", "3D 지도")] if P.get("space") else []) + ([("#engine", "엔진실")] if P.get("engine") else []) + [(f"#{x['id']}", f"{k+1}단계") for k, x in enumerate(P["steps"])]
     navl += [("#gallery", "갤러리"), ("#make", "직접 만들기"), ("#judge", "평가"), ("#sum", "정리"), (P["next"][0], "다음 →")]
     s += nav(navl)
     s += cover(P["cover_key"], P["cover_cap"], P["cover_cast"])
@@ -422,6 +435,7 @@ def build_part(P):
 <section><div class="wrap"><h2>오늘의 과제</h2>{talk(P['intro'])}{flow_strip(P['no'])}</div></section>
 """
     s += space(P)
+    s += space(P, "engine")
     for k, st in enumerate(P["steps"]):
         s += step(P, k + 1, st)
     s += gallery(P)
@@ -451,7 +465,7 @@ def build_index():
 <h1>구조 먼저 그리기 연구실 07<br>비지도학습 편 — 이름표 없이 그리는 캐릭터</h1>
 <p class="lead">비지도학습은 <b>정답 이름표 없이</b> 데이터 안의 구조를 찾습니다. 비슷한 것끼리 묶고, 줄였다가 되살리고, 핵심 축만 남기고, 한 방향으로 움직이고, 같이 나오는 것을 세고, 튀는 것을 찾고, 드문 곳을 잽니다. 이 편은 그 일곱 원리를 <b>캐릭터를 만드는 일곱 방법</b>과 하나씩 짝짓습니다. 마지막에는 그 원리를 모두 써서 <b>일일 알바 노을</b>을 새로 만듭니다.</p>
 <p class="byline">글 · 안상선 ((주)M-Robo 대표) · <a href="{AUTHOR_URL}">저자 소개</a> · {DATE} · {VER}</p></div></header>
-<section><div class="wrap">{three("비지도학습의 원리 일곱 가지와 캐릭터 만드는 방법 일곱 가지를 짝지어 실험으로 익히고, 그 원리로 기존 인물과 겹치지 않는 새 인물을 설계해 설정 시트까지 만듭니다.", "캐릭터를 여럿 만들고 여러 장면·화풍으로 옮기면 닮고, 흔들리고, 원하지 않는 것이 따라오고, 한 컷이 튑니다. 비지도학습은 바로 이런 '닮음·핵심·묶음·튐·빈 곳'을 숫자로 재는 도구입니다.", "캐릭터 디자인, 설정·표정 시트, 웹툰·콘티 검수, AI 프롬프트 쓰기, 새 등장인물 기획에 씁니다.", ABBR)}</div></section>
+<section><div class="wrap">{three("비지도학습으로 캐릭터 얼굴을 직접 그려 보는 작은 ‘얼굴 엔진’을 돌리고, 같은 원리가 큰 생성 AI 안에서 그림을 만드는 방식을 봅니다. 그 원리로 인물 구별·외형 고정값·베리에이션·새 인물 설계까지 함께 점검합니다.", "캐릭터를 여럿 만들고 여러 장면·화풍으로 옮기면 닮고, 흔들리고, 원하지 않는 것이 따라오고, 한 컷이 튑니다. 비지도학습은 바로 이런 '닮음·핵심·묶음·튐·빈 곳'을 숫자로 재는 도구입니다.", "캐릭터 디자인, 설정·표정 시트, 웹툰·콘티 검수, AI 프롬프트 쓰기, 새 등장인물 기획에 씁니다.", ABBR)}</div></section>
 <section id="howto"><div class="wrap"><h2>읽는 순서와 시간</h2><div class="box"><ul style="margin:0;padding-left:20px">
 <li><b>처음부터 차례로</b>(권장): 부마다 실험을 눌러 보며 25~35분, 전체 4시간 안팎입니다.</li>
 <li><b>앞 편을 안 봤다면</b>: 바로 읽어도 됩니다. 낱말은 다시 설명합니다. 표정은 <a href="{PREV_SITE}">06 표정 편</a>, 장면과 콘티는 <a href="{CONTI_SITE}">05 콘티 편</a>, 옷 이름과 나이 느낌은 <a href="{CLOTH_SITE}">01 옷장 편</a>, 구조·빛·확산 모델 기초는 <a href="{FIRST_SITE}">구조 먼저 보는 캐릭터 그리기 연구실</a>에 있습니다.</li>
@@ -461,7 +475,7 @@ def build_index():
 <section id="pairs"><div class="wrap"><h2>일곱 짝 — 비지도학습 원리 × 캐릭터 만드는 방법</h2>
 <p class="muted">왼쪽은 라벨 없이 데이터의 구조를 찾는 원리, 오른쪽은 그 원리를 옮긴 캐릭터 만드는 방법입니다. 부를 눌러 보세요.</p>
 <div class="panel"><div class="ph"><b>일곱 짝 지도</b><small>부를 고르면 짝이 강조됩니다</small></div><div data-panel="p0_pairs"></div><div class="ctrl"></div><div class="readout" aria-live="polite"></div></div>
-<p class="hint">짝 가운데 일부는 원리를 빌린 비유입니다(예: '외곽선 점 줄이기'와 오토인코더, '고정값 세 줄'과 주성분). 어디까지가 비유인지는 각 단계의 '주의할 점'에 밝혔습니다.</p></div></section>
+<p class="hint">그림을 그리는 쪽: 부마다 ‘엔진실’에서 표정 그림 91장을 이름표 없이 배운 얼굴 엔진이 실제로 얼굴을 그립니다(주성분 분석 = 가장 단순한 오토인코더). 큰 생성 AI(Genspark 등)는 같은 원리를 크게 키운 것이고, 이 사이트의 완성 그림은 큰 생성 AI가 그렸습니다. 단계 실험 가운데 일부는 원리를 빌린 비유이며(예: '외곽선 점 줄이기'), 어디까지가 비유인지는 각 단계의 '주의할 점'에 밝혔습니다.</p></div></section>
 <section id="parts"><div class="wrap"><h2>편 목록</h2>
 <p class="muted">모델은 하루·시아·모아(1·5·6부는 셋 모두, 2부 하루, 3부 시아, 4부 모아)와 7부의 일일 알바 노을입니다. 화가는 주판봇과 초파리, 평가단은 X1·X2·X3, 해설은 박사입니다.</p>
 <div class="cards">{cardh}</div></div></section>
@@ -550,7 +564,7 @@ def build_practice():
     open(os.path.join(ROOT, "practice", "index.html"), "w").write(s)
 
 if __name__ == "__main__":
-    JS = ["js_base.js", "js_practice_util.js", "js_tools.js", "js_panels.js", "js_space3d.js", "js_practice.js", "js_tail.js"]
+    JS = ["js_base.js", "js_practice_util.js", "js_tools.js", "js_panels.js", "js_engine_data.js", "js_engine.js", "js_space3d.js", "js_practice.js", "js_tail.js"]
     os.makedirs(os.path.join(ROOT, "practice"), exist_ok=True)
     open(os.path.join(ROOT, "assets", "panels.js"), "w").write("".join(open(os.path.join(ROOT, "build", f)).read() for f in JS))
     build_index()

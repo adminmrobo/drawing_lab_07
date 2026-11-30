@@ -40,7 +40,7 @@ function spRun(n){var cs=SP_START.map(function(c){return c.slice();}),a=spAssign
 
 /* ---------- 그리기 엔진 ---------- */
 var SP_VIEW={front:[0,0],side:[-90,0],top:[0,89],tilt:[-35,22]};
-function space3d(h,opt){var narrow=(h.clientWidth||640)<520,W=narrow?400:640,H=narrow?440:440;h.innerHTML='';
+function space3d(h,opt){var AX=opt.axes||SP_AX;var narrow=(h.clientWidth||640)<520,W=narrow?400:640,H=narrow?440:440;h.innerHTML='';
   var s=el('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':'실험 그림: '+opt.label,tabindex:0},h);var g=el('g',{},s);
   var st={yaw:rad(SP_VIEW.tilt[0]),pitch:rad(SP_VIEW.tilt[1])},S=Math.min(W,H)*(narrow?0.62:0.6),cx=W*0.5,cy=H*0.54;
   function pr(p){var x=p[0]-0.5,y=p[1]-0.5,z=p[2]-0.5,cyw=Math.cos(st.yaw),syw=Math.sin(st.yaw),cp=Math.cos(st.pitch),sp=Math.sin(st.pitch);
@@ -52,12 +52,12 @@ function space3d(h,opt){var narrow=(h.clientWidth||640)<520,W=narrow?400:640,H=n
   function frame(){var E=[[0,0,0],[1,0,0],[1,0,1],[0,0,1]];for(var i=1;i<4;i++){api.line([i/4,0,0],[i/4,0,1],{stroke:'#eef1f4'});api.line([0,0,i/4],[1,0,i/4],{stroke:'#eef1f4'});}
     api.poly(E,{stroke:'#d5dbe2'});[[0,1,0],[1,1,0],[1,1,1],[0,1,1]].forEach(function(t,i){api.line(E[i],t,{stroke:'#e3e8ee',dash:'3 4'});});api.poly([[0,1,0],[1,1,0],[1,1,1],[0,1,1]],{stroke:'#e3e8ee'});
     api.line([0,0,0],[1.08,0,0],{stroke:C.navy,w:2});api.line([0,0,0],[0,1.08,0],{stroke:C.navy,w:2});api.line([0,0,0],[0,0,1.08],{stroke:C.navy,w:2});
-    var o=pr([0,0,0]),fs=narrow?13:12;[[[1.1,0,0],SP_AX[0]+' →','start'],[[0,1.12,0],'↑ '+SP_AX[1],'start'],[[0,0,1.12],SP_AX[2]+' →','middle']].forEach(function(t){var q=pr(t[0]);if(Math.hypot(q[0]-o[0],q[1]-o[1])>45)var qq=pr(t[0]),dx=t[1].charAt(0)==='↑'?-8:0;if(t[2]==='start')dx=Math.max(dx,6-qq[0]);api.text(t[0],t[1],{dx:dx,size:fs,fill:C.navy,weight:'bold',anchor:t[2]});});}
+    var o=pr([0,0,0]),fs=narrow?13:12;[[[1.1,0,0],AX[0]+' →','start'],[[0,1.12,0],'↑ '+AX[1],'start'],[[0,0,1.12],AX[2]+' →','middle']].forEach(function(t){var q=pr(t[0]);if(Math.hypot(q[0]-o[0],q[1]-o[1])<=45)return;var dx=t[1].charAt(0)==='↑'?-8:0;if(t[2]==='start')dx=Math.max(dx,6-q[0]);api.text(t[0],t[1],{dx:dx,size:fs,fill:C.navy,weight:'bold',anchor:t[2]});});}
   function render(){while(g.firstChild)g.removeChild(g.firstChild);frame();var D=opt.draw(api)||[];
     D.forEach(function(d){var q=pr(d.p);if(d.drop){var f=pr([d.p[0],0,d.p[2]]);el('line',{x1:q[0],y1:q[1],x2:f[0],y2:f[1],stroke:'#aab4be','stroke-dasharray':'2 3'},g);el('ellipse',{cx:f[0],cy:f[1],rx:3.2*f[3],ry:1.6*f[3],fill:'#c3cbd3'},g);}d._q=q;});
     D.sort(function(a,b){return b._q[2]-a._q[2];}).forEach(function(d){var q=d._q,r=(d.r||6)*q[3];
       if(d.img){var w=(narrow?30:36)*q[3]*(d.k||1);el('rect',{x:q[0]-w/2-2.5,y:q[1]-w/2-2.5,width:w+5,height:w+5,rx:4,fill:d.fill,opacity:d.op==null?1:d.op},g);
-        var im=el('image',{x:q[0]-w/2,y:q[1]-w/2,width:w,height:w,preserveAspectRatio:'xMidYMid slice',opacity:d.op==null?1:d.op},g);im.setAttributeNS('http://www.w3.org/1999/xlink','href','assets/thumb/'+d.img+'.webp');im.setAttribute('href','assets/thumb/'+d.img+'.webp');
+        var im=el('image',{x:q[0]-w/2,y:q[1]-w/2,width:w,height:w,preserveAspectRatio:'xMidYMid slice',opacity:d.op==null?1:d.op},g);var src=d.img.indexOf('engine/')===0?'assets/'+d.img+'.webp':'assets/thumb/'+d.img+'.webp';im.setAttribute('href',src);
         if(d.ring)el('rect',{x:q[0]-w/2-6,y:q[1]-w/2-6,width:w+12,height:w+12,rx:6,fill:'none',stroke:d.ring,'stroke-width':3},g);
         if(d.label)ktxt(g,q[0],q[1]-w/2-8,d.label,{size:12,anchor:'middle',fill:C.ink,weight:'bold'});return;}
       if(d.shape==='flag'){el('rect',{x:q[0]-r,y:q[1]-r,width:2*r,height:2*r,fill:'#fff',stroke:d.fill,'stroke-width':3,transform:'rotate(45 '+q[0]+' '+q[1]+')'},g);}
@@ -75,27 +75,44 @@ function space3d(h,opt){var narrow=(h.clientWidth||640)<520,W=narrow?400:640,H=n
   ctl(h).insertBefore(bar,ctl(h).firstChild);var vb=bar.querySelectorAll('button');vb.forEach(function(b){b.addEventListener('click',function(){vb.forEach(function(x){x.classList.remove('on');});b.classList.add('on');go(b.dataset.view);});});
   api.render=render;render();return api;}
 
-/* 1부: 그림 22장을 쏟아 놓고 → 특징을 재서 제자리에 놓고 → 이름표 없이 무리 짓고 → 무리로 모으기 */
-P.p1_space=function(h){var c=ctl(h),it=0,cs=SP_START.map(function(x){return x.slice();}),a=spAssign(SP_PTS,cs),ph='pile',u=0,gt=0;
-  function pos(i){var q=SP_PTS[i].p,b=lerp3(SP_PILE[i],q,u);return gt?lerp3(b,cs[a[i]],gt*0.55):b;}
+/* 1부: 얼굴 엔진이 배운 지도 — 아이콘 91장을 쏟아 놓고 → 엔진이 잰 숫자로 제자리에 놓고 → 이름표 없이 무리 짓고 → 무리 평균 얼굴 보기 */
+var EP=ENG.codes.map(function(z){return ENG_3D.to(z);});
+var EP_PILE=(function(){var r=rng(11);return EP.map(function(){return [0.3+r()*0.4,0.02+r()*0.16,0.3+r()*0.4];});})();
+var EP_K=7,EP_START=engKM(3,EP_K).start.map(function(c){return ENG_3D.to(c);});
+function epAssign(cs){return EP.map(function(p){var b=0,bd=9;cs.forEach(function(c,i){var d=d3(p,c);if(d<bd){bd=d;b=i;}});return b;});}
+function epMeans(a,cs){return cs.map(function(c,i){var g=EP.filter(function(p,j){return a[j]===i;});if(!g.length)return c;return [0,1,2].map(function(t){return g.reduce(function(s,p){return s+p[t];},0)/g.length;});});}
+function epJ(a,cs){return EP.reduce(function(s,p,i){var d=d3(p,cs[a[i]]);return s+d*d;},0);}
+var EP_COL=['#2458d6','#e8590c','#0f8f84','#9c36b5','#c9302c','#b08900','#5c6b7a'];
+P.p1_space=function(h){var c=ctl(h),it=0,cs=EP_START.map(function(x){return x.slice();}),a=epAssign(cs),ph='pile',u=0,gt=0;
   function lerp3(x,y,t){return [lerp(x[0],y[0],t),lerp(x[1],y[1],t),lerp(x[2],y[2],t)];}
+  function pos(i){var b=lerp3(EP_PILE[i],EP[i],u);return gt?lerp3(b,cs[a[i]],gt*0.6):b;}
   function anim(set,cb){if(RM){set(1);sp.render();cb&&cb();return;}var t0=null;function f(ts){if(t0==null)t0=ts;var k=clamp((ts-t0)/900,0,1),e=k*k*(3-2*k);set(e);sp.render();if(k<1)requestAnimationFrame(f);else cb&&cb();}requestAnimationFrame(f);}
   function placed(cb){if(ph!=='pile'){cb&&cb();return;}ph='moving';tell();anim(function(e){u=e;},function(){ph='placed';tell();cb&&cb();});}
-  function tell(){var o=out(h);if(ph==='pile'||ph==='moving'){o.innerHTML=ph==='pile'?'그림 22장이 이름표 없이 한 더미로 쌓여 있습니다. 아직 아무 특징도 재지 않았습니다. <b>‘특징 재서 놓기’</b>를 눌러 보세요.':'그림마다 머리색 밝기·실루엣 크기·대표색 따뜻함을 재서 그 자리로 옮기는 중입니다…';return;}
-    var nx=spMeans(SP_PTS,a,cs),moved=cs.some(function(x,i){return d3(x,nx[i])>1e-6;}),J=spInertia(SP_PTS,cs,a),n=[0,1,2].map(function(i){return a.filter(function(x){return x===i;}).length;});
-    var hit=0;[0,1,2].forEach(function(i){var cnt={};SP_PTS.forEach(function(q,j){if(a[j]===i)cnt[q.g]=(cnt[q.g]||0)+1;});var mx=0;for(var k in cnt)mx=Math.max(mx,cnt[k]);hit+=mx;});
-    o.innerHTML='반복 <b>'+it+'번</b> · 깃발까지 거리 제곱의 합 <b>'+f2(J,3)+'</b> · 무리 크기 '+n.join('·')+' · 실제 인물과 맞는 그림 <b>'+hit+'/'+SP_PTS.length+'</b><br>'+
-      (gt?'무리마다 깃발 쪽으로 그림을 모아 보여 줍니다. 보기 좋게 당긴 것이고, 특징값은 그대로입니다.':moved?'아직 깃발이 움직입니다. ‘한 걸음’을 더 눌러 보세요.':'깃발이 더 움직이지 않습니다. 이름표 없이도 세 무리가 하루·시아·모아로 갈렸습니다. ‘무리로 모으기’를 눌러 보세요.')+
-      (rv(h,'odd')?' 고리 친 그림은 정면에서 보면 하루와 모아 사이에 끼지만, 옆에서 보면 대표색 축에서 모아 쪽에 붙어 있습니다.':'');}
-  var sp=space3d(h,{label:'그림 22장을 특징 세 개로 재서 공간에 놓고 무리 짓기',draw:function(){var dot=rv(h,'dot'),odd=rv(h,'odd'),pile=ph==='pile'||ph==='moving';
-    var D=SP_PTS.map(function(q,i){var col=pile?'#c3cbd3':KM_COL[a[i]];return {p:pos(i),img:dot?null:q.img,fill:col,r:q.main?8:5.5,drop:!pile||u>0.5,ring:odd&&q.odd?C.red:null};});
-    if(!pile&&!gt)cs.forEach(function(x,i){D.push({p:x,fill:KM_COL[i],shape:'flag',r:8});});return D;}});
+  function tell(){var o=out(h);if(ph!=='placed'){o.innerHTML=ph==='pile'?'표정 그림 91장이 이름표 없이 한 더미로 쌓여 있습니다. <b>‘엔진으로 재서 놓기’</b>를 눌러 보세요.':'엔진이 그림마다 숫자 세 개(축 1·2·3)를 재서 그 자리로 옮기는 중입니다…';return;}
+    var nx=epMeans(a,cs),moved=cs.some(function(x,i){return d3(x,nx[i])>1e-9;}),n=[];for(var q=0;q<EP_K;q++)n.push(a.filter(function(x){return x===q;}).length);
+    o.innerHTML='반복 <b>'+it+'번</b> · 깃발까지 거리 제곱의 합 <b>'+f2(epJ(a,cs),3)+'</b> · 무리 크기 '+n.join('·')+' · 실제 인물과 맞는 그림 <b>'+engHit(a,EP_K)+'/'+ENG.n+'</b><br>'+
+      (gt?'무리마다 깃발 쪽으로 그림을 모아 보여 줍니다. 보기 좋게 당긴 것이고, 엔진이 잰 숫자는 그대로입니다.':moved?'아직 깃발이 움직입니다. ‘한 걸음’을 더 눌러 보세요.':'깃발이 멈췄습니다. 축 세 개만으로도 그림 대부분이 인물별로 모였습니다. 같은 메이드복을 입은 시아와 모아가 서로 섞이는 것이 보입니다. 아래 ‘엔진실’에서 축을 늘려 보세요.');}
+  var sp=space3d(h,{label:'얼굴 엔진이 배운 세 축 공간에 표정 그림 91장 놓기',axes:['축 1 (사람 얼굴 ↔ 기계 얼굴)','축 2 (차가운 색 ↔ 주황색)','축 3 (밝은 갈색 ↔ 짙은 색)'],draw:function(){var dot=rv(h,'dot'),pile=ph!=='placed';
+    var D=EP.map(function(p,i){return {p:pos(i),img:dot?null:'engine/'+ENG.name[i],k:0.8,fill:pile?'#c3cbd3':EP_COL[a[i]],r:5,drop:!pile||u>0.5};});
+    if(!pile&&!gt)cs.forEach(function(x,i){D.push({p:x,fill:EP_COL[i],shape:'flag',r:8});});return D;}});
   c.querySelectorAll('[data-a]').forEach(function(b){b.addEventListener('click',function(){var A=b.dataset.a;
     if(A==='place')placed();
-    if(A==='step'){if(gt){gt=0;}placed(function(){cs=spMeans(SP_PTS,a,cs);a=spAssign(SP_PTS,cs);it++;sp.render();tell();});}
-    if(A==='group')placed(function(){for(var i=0;i<20;i++){cs=spMeans(SP_PTS,a,cs);a=spAssign(SP_PTS,cs);}it=Math.max(it,2);anim(function(e){gt=e;},tell);});
-    if(A==='reset'){gt=0;u=0;ph='pile';it=0;cs=SP_START.map(function(x){return x.slice();});a=spAssign(SP_PTS,cs);sp.render();tell();}});});
+    if(A==='step'){gt=0;placed(function(){cs=epMeans(a,cs);a=epAssign(cs);it++;sp.render();tell();});}
+    if(A==='group')placed(function(){for(var i=0;i<50;i++){cs=epMeans(a,cs);a=epAssign(cs);}it=Math.max(it,1);anim(function(e){gt=e;},tell);});
+    if(A==='reset'){gt=0;u=0;ph='pile';it=0;cs=EP_START.map(function(x){return x.slice();});a=epAssign(cs);sp.render();tell();}});});
   allIn(h,function(){sp.render();tell();});sp.render();tell();};
+
+/* 1부 엔진실: 이름표 없이 무리 짓고, 무리마다 평균 얼굴을 엔진으로 그린다 */
+P.p1_engine=function(h){var s=null;function draw(){var k=+rv(h,'k'),dim=+rv(h,'dim'),R=engKM(dim,k),nar=(h.clientWidth||640)<520,W=nar?360:640,cols=Math.min(k,nar?3:5),rows=Math.ceil(k/cols),cw=W/cols,H=rows*170+10;
+    h.innerHTML='';s=el('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':'실험 그림: 무리마다 엔진이 그린 평균 얼굴'},h);
+    for(var q=0;q<k;q++){var x=(q%cols)*cw+cw/2,y=Math.floor(q/cols)*170+10,z=engCenter(R.a,q),mem=[];R.a.forEach(function(v,j){if(v===q)mem.push(j);});
+      if(z){var im=el('image',{x:x-50,y:y,width:100,height:100},s);im.setAttribute('href',engURL(z,ENG.K));el('rect',{x:x-50,y:y,width:100,height:100,fill:'none',stroke:EP_COL[q%7],'stroke-width':3,rx:6},s);}
+      ktxt(s,x,y+118,'그림 '+mem.length+'장',{size:13,anchor:'middle',weight:'bold',fill:C.ink});
+      mem.slice(0,5).forEach(function(j,t){var m=el('image',{x:x-50+t*20,y:y+126,width:20,height:20},s);m.setAttribute('href','assets/engine/'+ENG.name[j]+'.webp');});}
+    out(h).innerHTML='축 <b>'+dim+'개</b>로 무리 <b>'+k+'개</b> · 실제 인물과 맞는 그림 <b>'+R.hit+'/'+ENG.n+'</b> · 반복 '+R.it+'번<br>'+
+      '네모 안의 얼굴은 원래 그림이 아닙니다. 무리에 든 그림들의 숫자를 평균 내어 엔진이 <b>새로 그린</b> 평균 얼굴입니다. 아래 작은 그림은 그 무리에 든 그림 몇 장입니다.'+
+      (dim===24?' 축을 다 쓰면 오히려 덜 맞습니다. 뒤쪽 축에는 표정 같은 작은 차이가 섞여 인물 구별을 흐리기 때문입니다.':'');}
+  allIn(h,draw);draw();};
 
 /* 3부: 세 축을 두 축으로 누르기 — 어느 면에 누르나 */
 P.p3_space=function(h){var R=spPCA(SP_PTS);

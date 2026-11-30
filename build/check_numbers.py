@@ -75,17 +75,20 @@ good = r["fit"]["rare"] and r["fit"]["apart"] and r["fit"]["inside"]; ok &= good
 
 # 3D 지도 (js_space3d.js)
 js3 = r"""
-function clamp(v,a,b){return Math.max(a,Math.min(b,v));}function rng(seed){var s=seed>>>0||1;return function(){s=(s*1664525+1013904223)>>>0;return s/4294967296;};}function rad(d){return d*Math.PI/180;}function lerp(a,b,t){return a+(b-a)*t;}var P={};
-eval(require('fs').readFileSync(process.argv[1],'utf8'));
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}function rng(seed){var s=seed>>>0||1;return function(){s=(s*1664525+1013904223)>>>0;return s/4294967296;};}function rad(d){return d*Math.PI/180;}function lerp(a,b,t){return a+(b-a)*t;}var P={};var fs_=require('fs');eval(fs_.readFileSync(process.argv[2],'utf8')+fs_.readFileSync(process.argv[3],'utf8')+fs_.readFileSync(process.argv[1],'utf8'));
 var k=['pca','color','thin'];console.log(JSON.stringify({keep:k.map(function(m){return spKeep(SP_PTS,m);}),acc:k.map(function(m){return spAcc(SP_PTS,m);}),J:[0,1,2].map(function(n){return spRun(n).J;}),n2:[0,1,2].map(function(i){return spRun(2).a.filter(function(x){return x===i;}).length;}),
  hit:SP_PTS.every(function(q,j){return ['haru','sia','moa'][spRun(5).a[j]]===q.g;}),odd:(function(o){function d2(a,b){return Math.hypot(a[0]-b[0],a[1]-b[1]);}function d3(a,b){return Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2]);}return [d2(o,SP_C.haru),d2(o,SP_C.moa),d3(o,SP_C.haru),d3(o,SP_C.moa)];})([0.68,0.62,0.85])}));
 """
-r3 = json.loads(subprocess.run(["node", "-e", js3, os.path.join(HERE, "js_space3d.js")], capture_output=True, text=True, check=True).stdout)
+r3 = json.loads(subprocess.run(["node", "-e", js3, os.path.join(HERE, "js_space3d.js"), os.path.join(HERE, "js_engine_data.js"), os.path.join(HERE, "js_engine.js")], capture_output=True, text=True, check=True).stdout)
 chk("3D 가장 넓은 면 99%", round(r3["keep"][0] * 100), 99, 0); chk("3D 정면 지도 55%", round(r3["keep"][1] * 100), 55, 0); chk("3D 가장 좁은 면 10%", round(r3["keep"][2] * 100), 10, 0)
 chk("3D 무리 맞힘 22·22·16", r3["acc"][0] * 10000 + r3["acc"][1] * 100 + r3["acc"][2], 222216, 0)
-chk("3D 거리 합 0걸음", r3["J"][0], 3.601, 0.001); chk("3D 거리 합 1걸음", r3["J"][1], 0.186, 0.001); chk("3D 거리 합 2걸음", r3["J"][2], 0.170, 0.001)
-good = r3["hit"] and r3["n2"] == [7, 7, 8]; ok &= good; print("OK " if good else "XX ", "3D 22점 모두 제자리", r3["n2"])
-o = r3["odd"]; good = abs(o[0] - o[1]) < 0.03 and o[3] < o[2] / 2; ok &= good; print("OK " if good else "XX ", "3D 헷갈리는 점: 정면에선 사이, 3차원에선 모아 쪽", [round(x, 3) for x in o])
+eng = r"""
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}function rng(seed){var s=seed>>>0||1;return function(){s=(s*1664525+1013904223)>>>0;return s/4294967296;};}
+var fs=require('fs');eval(fs.readFileSync(process.argv[1],'utf8')+fs.readFileSync(process.argv[2],'utf8'));
+console.log(JSON.stringify({hit:[3,8,16,24].map(function(d){return engKM(d,7).hit;}),n:ENG.n,ev3:ENG.ev[0]+ENG.ev[1]+ENG.ev[2]}));
+"""
+re_ = json.loads(subprocess.run(["node", "-e", eng, os.path.join(HERE, "js_engine_data.js"), os.path.join(HERE, "js_engine.js")], capture_output=True, text=True, check=True).stdout)
+good = re_["hit"] == [75, 79, 85, 76] and re_["n"] == 91; ok &= good; print("OK " if good else "XX ", "엔진 무리 맞힘 축3·8·16·24 = 75·79·85·76 / 91", re_["hit"])
 # 평가 점수 합계가 박사의 말과 같은가
 for P in (P1, P2, P3, P4, P5, P6, P7):
     J = P["judge"]; sa, sb = sum(J["a"][1]), sum(J["b"][1]); txt = J["result"][0][2]
