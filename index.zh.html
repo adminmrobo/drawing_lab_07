@@ -43,11 +43,12 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <title>先画结构 研究室 07 · 无监督学习篇——不用名牌也能画的角色</title>
 <meta name="description" content="用七个原理（聚类·自编码器·降维·插值·关联规则·异常检测·密度估计）与七种角色制作方法（人物区分·先结构·外形固定·变化·服装道具·镜头检查·新角色）配对，通过实验学习，并最终从零创作出日结打工人茉雅。">
 <meta property="og:type" content="article"><meta property="og:title" content="先画结构 研究室 07 · 无监督学习篇——不用名牌也能画的角色"><meta property="og:description" content="用七个原理（聚类·自编码器·降维·插值·关联规则·异常检测·密度估计）与七种角色制作方法（人物区分·先结构·外形固定·变化·服装道具·镜头检查·新角色）配对，通过实验学习，并最终从零创作出日结打工人茉雅。">
-<meta property="og:image" content="https://adminmrobo.github.io/drawing_lab_07/assets/og/og_index.jpg"><meta property="og:url" content="https://adminmrobo.github.io/drawing_lab_07/index.html"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://adminmrobo.github.io/drawing_lab_07/assets/og/og_index.jpg"><meta property="og:url" content="https://adminmrobo.github.io/drawing_lab_07/index.zh.html"><meta name="twitter:card" content="summary_large_image">
 <meta name="author" content="Ahn Sangsun">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/lab.css">
+
 <link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans SC",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body data-root="">
@@ -84,7 +85,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <tr><td>距离</td><td>√((x₁ − x₂)² + (y₁ − y₂)²)，小于0.2就容易混淆</td><td>小晓↔茉雅 0.29 → 假发 0.15</td><td><a href="01_cluster.html#s1">第1部 第1步</a></td></tr>
 <tr><td>代表色</td><td>min(|A − B|, 360 − |A − B|) ≥ 60°</td><td>330°与35° → 65°</td><td><a href="01_cluster.html#s4">第1部 第4步</a></td></tr>
 <tr><td>压缩率</td><td>保留的点 ÷ 原始的点</td><td>12 ÷ 72 ≈ 0.17</td><td><a href="02_autoencoder.html#s1">第2部 第1步</a></td></tr>
-<tr><td>骨架</td><td>13点 × 2 = 26个数字</td><td>그림 숫자의 약 3만 분의 1</td><td><a href="02_autoencoder.html#s3">第2部 第3步</a></td></tr>
+<tr><td>骨架</td><td>13点 × 2 = 26个数字</td><td>约为图像数字的三万分之一</td><td><a href="02_autoencoder.html#s3">第2部 第3步</a></td></tr>
 <tr><td>固定值</td><td>不同 · 保留 · 彼此不同轴，三条</td><td>西娅：黑发 · 无装饰 · 灰眼</td><td><a href="03_reduce.html#s3">第3部 第3步</a></td></tr>
 <tr><td>累计解释力</td><td>前k个之和 ÷ 总和</td><td>三轴 6.2 ÷ 8.0 = 77.5%</td><td><a href="03_reduce.html#s4">第3部 第4步</a></td></tr>
 <tr><td>插值</td><td>A + t × (B − A)</td><td>0.2 + 0.5 × 0.8 = 0.6</td><td><a href="04_interp.html#s1">第4部 第1步</a></td></tr>
