@@ -46,6 +46,8 @@
 | 7 | `07_newface.html` | 밀도 추정 × 새 인물 — 밀도 지도, 공고, 만드는 순서, 합격 자리 |
 | 8 | `practice/index.html` | 실전 연습장 — 무리 짓기대 · 압축 작업대 · 고정값 저울 · 알바 모집 데스크 |
 
+- 인형으로 직접 돌려 보기: 3·4부 끝에 그 부의 자세나 표정을 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
+
 ## 빌드와 점검
 ```
 python3 build/build.py            # 페이지 + assets/panels.js
