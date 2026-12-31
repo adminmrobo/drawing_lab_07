@@ -52,7 +52,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A side kick pressed flat from one direction into an outline. From here you can hardly tell how far the leg extends.",
+    "Set \"Side turn\" to 15 degrees and the extended leg appears. What information remains depends on the direction you press from."
+   ],
+   "zh": [
+    "把侧踢从一个方向压平，只留轮廓。从这个方向几乎看不出腿伸了多远。",
+    "把“水平旋转”设为 15 度，就能看到伸出的腿。从哪个方向压平，决定留下哪些信息。"
+   ],
+   "ja": [
+    "横蹴りを一方向から押しつぶし、輪郭だけを残した姿です。この向きでは、足をどれだけ伸ばしたかほとんど分かりません。",
+    "「横回転」を15度に変えると、伸ばした足が見えます。どの方向から押しつぶすかで、残る情報が違います。"
+   ],
+   "uz": [
+    "Yon tepki bir tomondan yassilanib, faqat kontur qolgan. Bu yoʻnalishdan oyoq qancha choʻzilgani deyarli bilinmaydi.",
+    "«Yonga aylanish»ni 15 darajaga qoʻysangiz, choʻzilgan oyoq koʻrinadi. Qaysi tomondan yassilashga qarab qoladigan maʼlumot oʻzgaradi."
+   ],
+   "ru": [
+    "Боковой удар, сплющенный с одной стороны в контур. Отсюда почти не видно, насколько вытянута нога.",
+    "Поставьте «Поворот вбок» на 15 градусов — вытянутая нога станет видна. Что сохранится, зависит от направления сплющивания."
+   ],
+   "vi": [
+    "Cú đá ngang bị ép phẳng theo một hướng, chỉ còn đường viền. Từ hướng này gần như không thấy chân duỗi bao xa.",
+    "Đặt \"Xoay ngang\" ở 15 độ thì thấy chân duỗi. Ép theo hướng nào thì thông tin còn lại khác nhau."
+   ]
+  }
  },
  "04_interp.html": {
   "see": "기본 얼굴에서 기쁨 쪽으로 절반만 옮긴 표정입니다. 두 점 사이의 한가운데입니다.",
@@ -107,6 +133,32 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "An expression moved halfway from the neutral face toward joy: the midpoint between two points.",
+    "Move \"Strength\" slowly from 0% to 100%. The expression follows a single direction."
+   ],
+   "zh": [
+    "从基本脸向喜悦移动一半的表情，正是两点之间的中点。",
+    "把“强度”从 0% 慢慢移到 100%。表情沿着一个方向连续变化。"
+   ],
+   "ja": [
+    "基本の顔から喜びへ半分だけ移した表情です。二つの点のちょうど真ん中です。",
+    "「強さ」を0%から100%までゆっくり動かしてください。表情が一つの方向に沿ってつながります。"
+   ],
+   "uz": [
+    "Oddiy yuzdan quvonch tomon yarim yoʻl surilgan ifoda: ikki nuqtaning oʻrtasi.",
+    "«Kuchi»ni 0% dan 100% gacha sekin suring. Ifoda bitta yoʻnalish boʻylab oʻzgaradi."
+   ],
+   "ru": [
+    "Выражение на полпути от обычного лица к радости: середина между двумя точками.",
+    "Медленно двигайте «Силу» от 0% до 100%. Выражение меняется вдоль одного направления."
+   ],
+   "vi": [
+    "Biểu cảm đi nửa đường từ mặt cơ bản đến vui: điểm giữa của hai điểm.",
+    "Kéo từ từ \"Cường độ\" từ 0% đến 100%. Biểu cảm nối tiếp nhau theo một hướng."
+   ]
+  }
  }
 }
