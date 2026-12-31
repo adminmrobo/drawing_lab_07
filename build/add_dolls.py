@@ -14,7 +14,7 @@ T = {  # 제목, 해 볼 것, 누르면, 캐릭터 엔진, 다른 강의, 그림
 "uz": ("Qoʻgʻirchoqni oʻzingiz aylantiring", "Sinab koʻring", "Qoʻgʻirchoqni bossangiz, personaj dvigatelida oʻsha sahna ochiladi.", "Personaj dvigateli", "Boshqa darslarni ham qoʻgʻirchoqda koʻrish", "%s qoʻgʻirchogʻi, shu qism sahnasi"),
 "ru": ("Поверните кукол сами", "Попробуйте", "Нажмите на куклу — та же сцена откроется в движке персонажей.", "Движок персонажей", "Другие уроки с куклами", "Кукла: %s, сцена этой части"),
 "vi": ("Tự xoay búp bê", "Hãy thử", "Bấm vào búp bê để mở đúng cảnh đó trong Bộ máy nhân vật.", "Bộ máy nhân vật", "Xem các bài khác bằng búp bê", "Búp bê %s, cảnh của phần này")}
-NM = {"zh": {"하루": "Haru", "모아": "茉雅", "시아": "西娅", "작화선생": "作画老师"}, "ja": {"하루": "ハル", "모아": "モア", "시아": "シア", "작화선생": "作画先生"}, "ru": {"하루": "Хару", "모아": "Моа", "시아": "Сиа", "작화선생": "Учительница рисования"},
+NM = {"zh": {"하루": "Haru", "모아": "茉雅", "시아": "西娅", "작화선생": "作画老师"}, "ja": {"하루": "ハル", "모아": "モア", "시아": "シア", "작화선생": "作画先生"}, "ru": {"하루": "Хару", "모아": "Моа", "시아": "Сия", "작화선생": "Учительница рисования"},
 "en": {"하루": "Haru", "모아": "Moa", "시아": "Sia", "작화선생": "Drawing Teacher"}, "uz": {"하루": "Haru", "모아": "Moa", "시아": "Sia", "작화선생": "Rasm ustozi"}, "vi": {"하루": "Haru", "모아": "Moa", "시아": "Sia", "작화선생": "Cô giáo vẽ"}}
 def run():
     """번역판(<이름>.<언어>.html)이 있으면 dolls.json의 번역(tr)으로 함께 넣는다."""
