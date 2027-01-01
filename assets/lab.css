@@ -268,3 +268,5 @@ details.gal summary{cursor:pointer;font-weight:700;color:var(--navy)}
 .panel.space3d svg{cursor:grab;max-height:520px}
 .panel.space3d svg:active{cursor:grabbing}
 .panel.space3d svg:focus{outline:2px solid var(--teal);outline-offset:2px}
+
+.kg-item,.kg-item div{overflow-wrap:anywhere}
